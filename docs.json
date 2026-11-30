@@ -58,6 +58,7 @@
           "uv-light-for-hvac-systems",
           "high-indoor-humidity",
           "humidity-control",
+          "uv-light-system-maintenance",
           "indoor-air-quality-maintenance",
           "hvac-filter-merv-rating",
           "air-filters",
@@ -85,6 +86,8 @@
           "ac-system-load-calculation",
           "energy-efficiency-standards",
           "hvac-system-efficiency-assessment",
+          "decreased-ac-efficiency",
+          "energy-efficiency-in-refrigeration",
           "high-energy-bills",
           "seer-rating",
           "btu",
@@ -108,6 +111,7 @@
           "electrical-connections",
           "epa-certification-for-refrigerant-handling",
           "drain-line-clearing",
+          "epa-refrigerant-management-regulations",
           "evaporator-coil",
           "condensate-drain-line",
           "ac-not-cooling",
@@ -184,6 +188,7 @@
           "extended-labor-warranty",
           "leak-detection",
           "ac-manufacturer-warranty",
+          "florida-ac-maintenance-requirements",
           "air-conditioning-tune-up",
           "reduced-ac-system-lifespan",
           "manufacturer-warranty",
@@ -201,6 +206,8 @@
         "group": "Commercial Refrigeration",
         "pages": [
           "commercial-refrigeration-repair",
+          "commercial-refrigeration-electrical-system-diagnosis",
+          "unusual-operating-noises-commercial-refrigeration-unit",
           "walk-in-cooler",
           "walk-in-freezer",
           "reach-in-refrigerator",
@@ -209,6 +216,12 @@
           "food-safety-temperature-requirements",
           "hfc-phasedown",
           "emergency-refrigeration-repair"
+        ]
+      },
+      {
+        "group": "Heating",
+        "pages": [
+          "heat-exchanger-maintenance"
         ]
       },
       {
@@ -240,19 +253,31 @@
           "ac-inspection",
           "cac1819909",
           "annual-maintenance-contract",
+          "maintenance-agreement",
           "ac-system-performance-test",
+          "energy-consumption-analysis",
           "temperature-differential-test",
           "psychrometric-testing",
           "component-lubrication",
           "fan-blade-inspection",
           "v-belt-inspection",
+          "whole-house-air-purifier-maintenance",
           "duct-leak-testing",
           "noise-assessment",
           "hvac-industry-standards",
           "inspection-of-safety-controls",
           "service-records",
+          "unit-start-up-and-shutdown-procedures",
           "air-pressure-gauge",
-          "lubrication-of-moving-parts"
+          "lubrication-of-moving-parts",
+          "capillary-tube",
+          "evacuation-and-recharge"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "about-this-guide"
         ]
       },
       {
@@ -271,12 +296,6 @@
         "group": "Reviews",
         "pages": [
           "poulin-cooling-ac-and-refrigeration-reviews"
-        ]
-      },
-      {
-        "group": "About",
-        "pages": [
-          "about-this-guide"
         ]
       }
     ]
