@@ -7,6 +7,7 @@ Educational and promotional guide to Poulin Cooling A/C and Refrigeration.
 Browse the knowledge base articles below.
 
 * [Air Conditioning Contractor](doc:air-conditioning-contractor)
+* [Extended Labor Warranty](doc:extended-labor-warranty)
 * [Energy Star Certified AC Units](doc:energy-star-certified-ac-units)
 * [AC Manufacturer Warranty](doc:ac-manufacturer-warranty)
 * [HVAC System Efficiency Assessment](doc:hvac-system-efficiency-assessment)
@@ -14,6 +15,7 @@ Browse the knowledge base articles below.
 * [V-Belt Inspection](doc:v-belt-inspection)
 * [Drain Line Clearing](doc:drain-line-clearing)
 * [Service Records](doc:service-records)
+* [Variable Refrigerant Flow](doc:variable-refrigerant-flow)
 * [Blower Motors](doc:blower-motors)
 * [Walk-In Freezer](doc:walk-in-freezer)
 * [Landlords](doc:landlords)
@@ -22,6 +24,7 @@ Browse the knowledge base articles below.
 * [Programmable Thermostat](doc:programmable-thermostat)
 * [Static Pressure Testing](doc:static-pressure-testing)
 * [AC Leak Detection](doc:ac-leak-detection)
+* [Cooling Efficiency](doc:cooling-efficiency)
 * [Comfort](doc:comfort)
 * [Poulin Cooling A/C and Refrigeration service area in Belleair Beach, FL](doc:serving-belleair-beach-fl)
 * [About this guide](doc:about-this-guide)
