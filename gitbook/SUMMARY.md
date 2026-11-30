@@ -39,6 +39,7 @@
 ## AC Installation
 
 * [New Construction AC Installation](new-construction-ac-installation.md)
+* [Contractor AC Installation Warranty](contractor-ac-installation-warranty.md)
 
 ## AC Maintenance
 
@@ -50,6 +51,8 @@
 
 ## Commercial Refrigeration
 
+* [Walk-In Freezer](walk-in-freezer.md)
+* [HFC Phasedown](hfc-phasedown.md)
 * [Emergency Refrigeration Repair](emergency-refrigeration-repair.md)
 
 ## More Topics
