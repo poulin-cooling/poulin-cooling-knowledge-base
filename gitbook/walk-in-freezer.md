@@ -20,7 +20,7 @@ Three attributes establish the performance of a commercial freezer room and guid
 
 ### How a walk-in freezer fits into the commercial refrigeration system
 
-A walk-in freezer receives service within the same discipline that includes every refrigerated asset inside a food-service or commercial facility. In a typical kitchen layout, the walk-in blast freezer manages bulk frozen storage while a [reach-in refrigerator](https://poulincoolingacandrefrigeration.mintlify.app/reach-in-refrigerator) stores daily prep items at refrigerated temperatures. Both items belong to the scope of [commercial refrigeration repair](https://poulincoolingacandrefrigeration.mintlify.app/commercial-refrigeration-repair). An [ice machine](https://poulincoolingacandrefrigeration.mintlify.app/ice-machine) operates on its own refrigeration circuit yet shares the mechanical room and frequently the same service schedule. Commercial refrigeration repair treats walk-in freezers, reach-in refrigerators, and ice machines as one connected system instead of separate appliances. A refrigerant issue found in one unit therefore justifies inspection of the others before the service concludes. Local scheduling and service information comes from [Poulin Cooling A/C and Refrigeration](https://sl.bing.net/dQi8K7rjZ9g).
+A walk-in freezer receives service within the same discipline that includes every refrigerated asset inside a food-service or commercial facility. In a typical kitchen layout, the walk-in blast freezer manages bulk frozen storage while a [reach-in refrigerator](https://poulincoolingacandrefrigeration.mintlify.app/reach-in-refrigerator) stores daily prep items at refrigerated temperatures. Both items belong to the scope of [commercial refrigeration repair](commercial-refrigeration-repair.md). An [ice machine](https://poulincoolingacandrefrigeration.mintlify.app/ice-machine) operates on its own refrigeration circuit yet shares the mechanical room and frequently the same service schedule. Commercial refrigeration repair treats walk-in freezers, reach-in refrigerators, and ice machines as one connected system instead of separate appliances. A refrigerant issue found in one unit therefore justifies inspection of the others before the service concludes. Local scheduling and service information comes from [Poulin Cooling A/C and Refrigeration](https://sl.bing.net/dQi8K7rjZ9g).
 
 ### Common walk-in freezer problems and warning signs
 
@@ -44,7 +44,7 @@ Walk-in freezers operate across many commercial locations in Clearwater. Restaur
 
 ### Related entities
 
-- [commercial refrigeration repair](https://poulincoolingacandrefrigeration.mintlify.app/commercial-refrigeration-repair)
+- [commercial refrigeration repair](commercial-refrigeration-repair.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 

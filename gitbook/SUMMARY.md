@@ -51,6 +51,7 @@
 
 ## Commercial Refrigeration
 
+* [Commercial Refrigeration Repair](commercial-refrigeration-repair.md)
 * [Walk-In Freezer](walk-in-freezer.md)
 * [HFC Phasedown](hfc-phasedown.md)
 * [Emergency Refrigeration Repair](emergency-refrigeration-repair.md)
@@ -61,5 +62,6 @@
 * [Package Unit Air Conditioner](package-unit-air-conditioner.md)
 * [Aging HVAC Equipment](aging-hvac-equipment.md)
 * [Equipment Sizing](equipment-sizing.md)
+* [AC Freezing Up](ac-freezing-up.md)
 * [Noise Reduction](noise-reduction.md)
 * [Psychrometric Testing](psychrometric-testing.md)

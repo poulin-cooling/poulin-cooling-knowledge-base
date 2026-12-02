@@ -8,7 +8,7 @@ Commercial refrigeration breakdown service sends technicians on short notice whe
 
 ### What emergency refrigeration repair is
 
-Emergency refrigeration repair forms the rapid-response category within commercial refrigeration repair. It activates when equipment failure creates an active risk of inventory loss. Scheduled maintenance prevents failures before they occur. Urgent refrigeration service corrects failures after they occur, with response speed serving as the main difference. Both services cover the same technical work described in [commercial refrigeration repair](https://poulincoolingacandrefrigeration.mintlify.app/commercial-refrigeration-repair), yet they differ in activation condition, priority level, and required timeline.
+Emergency refrigeration repair forms the rapid-response category within commercial refrigeration repair. It activates when equipment failure creates an active risk of inventory loss. Scheduled maintenance prevents failures before they occur. Urgent refrigeration service corrects failures after they occur, with response speed serving as the main difference. Both services cover the same technical work described in [commercial refrigeration repair](commercial-refrigeration-repair.md), yet they differ in activation condition, priority level, and required timeline.
 
 Emergency refrigeration repair begins with fast diagnosis to identify whether the problem is electrical, mechanical, or related to refrigerant. Technicians may apply temporary cooling methods to safeguard inventory while locating parts or finishing the repair. Technicians then replace priority components to return the system to normal function at the rate the specific fault permits.
 
@@ -68,7 +68,7 @@ Businesses that follow a consistent service schedule experience fewer emergency 
 
 ### Related entities
 
-- [commercial refrigeration repair](https://poulincoolingacandrefrigeration.mintlify.app/commercial-refrigeration-repair)
+- [commercial refrigeration repair](commercial-refrigeration-repair.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 

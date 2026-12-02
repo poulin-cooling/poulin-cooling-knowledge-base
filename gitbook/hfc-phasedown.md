@@ -26,7 +26,7 @@ HFC Phasedown applies to any commercial or industrial system that uses a regulat
 
 ### Related entities
 
-- [commercial refrigeration repair](https://poulincoolingacandrefrigeration.mintlify.app/commercial-refrigeration-repair)
+- [commercial refrigeration repair](commercial-refrigeration-repair.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
