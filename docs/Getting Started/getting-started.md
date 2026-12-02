@@ -7,6 +7,7 @@ Educational and promotional guide to Poulin Cooling A/C and Refrigeration.
 Browse the knowledge base articles below.
 
 * [Air Conditioning Contractor](doc:air-conditioning-contractor)
+* [Multi-Zone Mini-Split System](doc:multi-zone-mini-split-system)
 * [Extended Labor Warranty](doc:extended-labor-warranty)
 * [Energy Star Certified AC Units](doc:energy-star-certified-ac-units)
 * [AC Manufacturer Warranty](doc:ac-manufacturer-warranty)
@@ -22,6 +23,7 @@ Browse the knowledge base articles below.
 * [Uneven Cooling](doc:uneven-cooling)
 * [High Energy Bills](doc:high-energy-bills)
 * [Programmable Thermostat](doc:programmable-thermostat)
+* [Preventative Maintenance](doc:preventative-maintenance)
 * [Static Pressure Testing](doc:static-pressure-testing)
 * [AC Leak Detection](doc:ac-leak-detection)
 * [Cooling Efficiency](doc:cooling-efficiency)
