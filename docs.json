@@ -192,6 +192,7 @@
           "air-conditioning-tune-up",
           "reduced-ac-system-lifespan",
           "manufacturer-warranty",
+          "maintenance-tune-up",
           "ac-tune-up",
           "coil-cleaning",
           "thermostat-calibration",
@@ -206,8 +207,10 @@
         "group": "Commercial Refrigeration",
         "pages": [
           "commercial-refrigeration-repair",
+          "heated-defrost-termination-switch",
           "commercial-refrigeration-electrical-system-diagnosis",
           "unusual-operating-noises-commercial-refrigeration-unit",
+          "high-energy-consumption-commercial-refrigeration-unit",
           "walk-in-cooler",
           "walk-in-freezer",
           "reach-in-refrigerator",
@@ -270,7 +273,11 @@
           "unit-start-up-and-shutdown-procedures",
           "air-pressure-gauge",
           "lubrication-of-moving-parts",
+          "supermarket-refrigeration-system",
+          "display-case-refrigeration-repair",
           "capillary-tube",
+          "r-404a",
+          "strip-curtains",
           "evacuation-and-recharge"
         ]
       },
