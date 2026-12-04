@@ -40,6 +40,7 @@
 
 * [New Construction AC Installation](new-construction-ac-installation.md)
 * [Contractor AC Installation Warranty](contractor-ac-installation-warranty.md)
+* [System Commissioning](system-commissioning.md)
 
 ## AC Maintenance
 

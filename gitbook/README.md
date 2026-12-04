@@ -1,4 +1,4 @@
-# Poulin Cooling A/C and Refrigeration
+# Clearwater Air Conditioning Knowledge Base
 
 Promotional and educational content about Poulin Cooling A/C and Refrigeration.
 

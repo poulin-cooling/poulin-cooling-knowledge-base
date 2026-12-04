@@ -1,10 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: "Poulin Cooling A/C and Refrigeration Knowledge Base"
+  title: "Clearwater Air Conditioning Knowledge Base"
   structure:
     - type: space
       key: knowledge-base
-      title: "Poulin Cooling A/C and Refrigeration Knowledge Base"
+      title: "Clearwater Air Conditioning Knowledge Base"
       path: knowledge-base
       default: true
       content:
