@@ -1,5 +1,5 @@
 ---
-title: Poulin Cooling A/C and Refrigeration
+title: Clearwater Air Conditioning Knowledge Base
 hidden: false
 ---
 Educational and promotional guide to Poulin Cooling A/C and Refrigeration.
@@ -13,17 +13,21 @@ Browse the knowledge base articles below.
 * [AC Manufacturer Warranty](doc:ac-manufacturer-warranty)
 * [HVAC System Efficiency Assessment](doc:hvac-system-efficiency-assessment)
 * [Energy Consumption Analysis](doc:energy-consumption-analysis)
+* [Capacitor Testing](doc:capacitor-testing)
 * [V-Belt Inspection](doc:v-belt-inspection)
 * [Drain Line Clearing](doc:drain-line-clearing)
 * [Service Records](doc:service-records)
 * [Variable Refrigerant Flow](doc:variable-refrigerant-flow)
 * [Blower Motors](doc:blower-motors)
+* [Line Set](doc:line-set)
 * [Walk-In Freezer](doc:walk-in-freezer)
+* [Defrost System](doc:defrost-system)
 * [Landlords](doc:landlords)
 * [Uneven Cooling](doc:uneven-cooling)
 * [High Energy Bills](doc:high-energy-bills)
 * [Programmable Thermostat](doc:programmable-thermostat)
 * [Preventative Maintenance](doc:preventative-maintenance)
+* [Coil Cleaning](doc:coil-cleaning)
 * [Static Pressure Testing](doc:static-pressure-testing)
 * [AC Leak Detection](doc:ac-leak-detection)
 * [Cooling Efficiency](doc:cooling-efficiency)
