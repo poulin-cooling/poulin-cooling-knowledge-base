@@ -30,6 +30,7 @@
 
 * [System Diagnostics](system-diagnostics.md)
 * [AC Electrical Wiring](ac-electrical-wiring.md)
+* [Electrical Connections](electrical-connections.md)
 
 ## AC Repair
 
@@ -54,6 +55,7 @@
 
 * [Commercial Refrigeration Repair](commercial-refrigeration-repair.md)
 * [Walk-In Freezer](walk-in-freezer.md)
+* [Defrost System](defrost-system.md)
 * [HFC Phasedown](hfc-phasedown.md)
 * [Emergency Refrigeration Repair](emergency-refrigeration-repair.md)
 
