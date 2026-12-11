@@ -14,11 +14,11 @@ Residential HVAC is the integrated system of equipment and ductwork that control
 
 ## What are ductless mini split systems?
 
-Ductless mini split systems are air conditioning systems with a separate outdoor condensing unit and one or more indoor air handling units connected by refrigerant lines, delivering zoned heating and cooling without ductwork. Available capacities, zone counts, efficiency ratings, piping limits, wall-penetration requirements, and outdoor operating ranges vary substantially by manufacturer and model; product-specific submittal data should be used for design and selection. Poulin Cooling A/C installs, repairs, and maintains ductless mini split systems throughout Clearwater, FL.
+Ductless mini split systems are air conditioning systems with a separate outdoor condensing unit and one or more indoor air handling units connected by refrigerant lines, delivering zoned heating and cooling without ductwork. Available capacities, zone counts, efficiency ratings, piping limits, wall-penetration requirements, and outdoor operating ranges vary substantially by manufacturer and model; product-specific submittal data should be used for design and selection. Ductless mini split systems are typically installed, repaired, and maintained by contractors in Clearwater, FL.
 
 ## What are heat pumps?
 
-Heat pumps are HVAC systems that transfer heat between indoor and outdoor environments, providing both heating and cooling from a single unit. A heat pump operates at a Coefficient of Performance (COP) between 2.5 and 4.5, meaning it delivers 2.5 to 4.5 units of thermal energy for every unit of electricity consumed. Heat pump installation, repair, and maintenance are services that residential and commercial property owners in Clearwater, FL can often arrange through local HVAC contractors.
+Heat pumps are HVAC systems that transfer heat between indoor and outdoor environments, providing both heating and cooling from a single unit. A heat pump operates at a Coefficient of Performance (COP) between 2.5 and 4.5, meaning it delivers 2.5 to 4.5 units of thermal energy for every unit of electricity consumed. Heat pump installation, repair, and maintenance can often be arranged by residential and commercial property owners in Clearwater, FL through local HVAC contractors.
 
 ## What is variable refrigerant flow?
 
@@ -34,7 +34,7 @@ Compressors are the mechanical heart of every refrigeration and air conditioning
 
 ## What are condenser units?
 
-Condenser units are the outdoor components of an air conditioning system that expel heat absorbed from indoor air back into the outside environment. A condenser unit houses three core parts: the condenser coil, the compressor, and the condenser fan. Condenser units of this kind are available in capacity classes ranging from 1.5 tons to 20 tons, and servicing them is a task that contractors in Clearwater, FL can handle across that range. Understanding how a condenser unit functions, what measurable attributes define its performance, and what signs indicate failure helps property owners protect their cooling investment before minor issues become full system failures.
+Condenser units are the outdoor components of an air conditioning system that expel heat absorbed from indoor air back into the outside environment. A condenser unit houses three core parts: the condenser coil, the compressor, and the condenser fan. Condenser units are generally available in capacity classes ranging from 1.5 tons to 20 tons, and servicing them is a task that HVAC contractors may be able to handle across that range. Understanding how a condenser unit functions, what measurable attributes define its performance, and what signs indicate failure helps property owners protect their cooling investment before minor issues become full system failures.
 
 ## What are blower motors?
 
@@ -102,7 +102,7 @@ A programmable thermostat is a device that automatically adjusts HVAC system ope
 
 ## What are thermostats?
 
-Thermostats are devices that automatically regulate temperature by controlling HVAC systems across a range of -10°F to 120°F. A thermostat connects directly to air conditioning and heating equipment, sending signals that start or stop operation based on a set target temperature. Thermostats are typically installed and serviced by HVAC technicians, and an air conditioning contractor may be able to assist with thermostat selection and diagnostics for common system types.
+Thermostats are devices that automatically regulate temperature by controlling HVAC systems across a range of -10°F to 120°F. A thermostat connects directly to air conditioning and heating equipment, sending signals that start or stop operation based on a set target temperature. Thermostats are typically installed and serviced by HVAC technicians, and selecting one usually involves matching it to the heating and air conditioning equipment it will control.
 
 ## What is cooling efficiency?
 
@@ -142,7 +142,7 @@ Preventative maintenance is a scheduled set of actions performed on air conditio
 
 ## What is AC not cooling?
 
-AC not cooling is a condition where an air conditioning unit fails to lower indoor air temperature to the thermostat set point. The discharge air temperature exceeds 70°F even when the thermostat is set to 70°F, and the temperature differential across the evaporator coil drops below 15°F. Poulin Cooling diagnoses and resolves AC not cooling conditions for residential and commercial properties throughout Clearwater, FL.
+AC not cooling is a condition where an air conditioning unit fails to lower indoor air temperature to the thermostat set point. The discharge air temperature exceeds 70°F even when the thermostat is set to 70°F, and the temperature differential across the evaporator coil drops below 15°F. Diagnosing AC not cooling typically involves measuring discharge air temperature and the temperature differential across the evaporator coil.
 
 ## What is uneven cooling?
 
