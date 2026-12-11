@@ -112,6 +112,8 @@
           "epa-certification-for-refrigerant-handling",
           "drain-line-clearing",
           "epa-refrigerant-management-regulations",
+          "electrical-components-in-refrigeration",
+          "florida-refrigerant-recovery-license",
           "evaporator-coil",
           "condensate-drain-line",
           "ac-not-cooling",
@@ -207,10 +209,12 @@
         "group": "Commercial Refrigeration",
         "pages": [
           "commercial-refrigeration-repair",
+          "defrost-timer",
           "heated-defrost-termination-switch",
           "commercial-refrigeration-electrical-system-diagnosis",
           "unusual-operating-noises-commercial-refrigeration-unit",
           "high-energy-consumption-commercial-refrigeration-unit",
+          "food-safety-regulations-refrigeration",
           "service-warranty-commercial-refrigeration-repair",
           "walk-in-cooler",
           "walk-in-freezer",
@@ -276,12 +280,16 @@
           "lubrication-of-moving-parts",
           "supermarket-refrigeration-system",
           "display-case-refrigeration-repair",
+          "deli-case-refrigeration-repair",
+          "beverage-cooler-repair",
           "capillary-tube",
           "r-404a",
           "r-448a",
           "strip-curtains",
           "door-closer",
-          "evacuation-and-recharge"
+          "icemaker-malfunction-commercial",
+          "evacuation-and-recharge",
+          "ansinsf-standard-7"
         ]
       },
       {
