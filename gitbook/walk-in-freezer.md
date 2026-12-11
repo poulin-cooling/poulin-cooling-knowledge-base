@@ -6,7 +6,7 @@ A walk-in freezer serves as commercial refrigeration equipment built to maintain
 
 ### What a walk-in freezer is and how it differs from a walk-in cooler
 
-A walk-in freezer functions as a sub-freezing storage room that holds temperatures between -10°F and 0°F. This range sits well below the 35°F to 41°F maintained by a fresh-holding cooler. The temperature difference creates every structural variation between a freezer and a [walk-in cooler](https://poulincoolingacandrefrigeration.mintlify.app/walk-in-cooler). Freezer walls use thicker insulation panels. The floor receives insulation plus a heated pressure-relief vent that stops ice formation under the slab. The refrigeration system employs a higher-capacity compressor to remove heat from the colder space. Ambient storage keeps products at room temperature without any mechanical refrigeration. A walk-in deep freeze occupies the opposite position on that scale.
+A walk-in freezer functions as a sub-freezing storage room that holds temperatures between -10°F and 0°F. This range sits well below the 35°F to 41°F maintained by a fresh-holding cooler. The temperature difference creates every structural variation between a freezer and a [walk-in cooler](walk-in-cooler.md). Freezer walls use thicker insulation panels. The floor receives insulation plus a heated pressure-relief vent that stops ice formation under the slab. The refrigeration system employs a higher-capacity compressor to remove heat from the colder space. Ambient storage keeps products at room temperature without any mechanical refrigeration. A walk-in deep freeze occupies the opposite position on that scale.
 
 ### Measurable attributes of a walk-in freezer
 
@@ -48,7 +48,7 @@ Walk-in freezers operate across many commercial locations in Clearwater. Restaur
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [walk-in cooler](https://poulincoolingacandrefrigeration.mintlify.app/walk-in-cooler)
+- [walk-in cooler](walk-in-cooler.md)
 
 - [reach-in refrigerator](https://poulincoolingacandrefrigeration.mintlify.app/reach-in-refrigerator)
 

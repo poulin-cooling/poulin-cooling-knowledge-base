@@ -54,6 +54,7 @@
 ## Commercial Refrigeration
 
 * [Commercial Refrigeration Repair](commercial-refrigeration-repair.md)
+* [Walk-In Cooler](walk-in-cooler.md)
 * [Walk-In Freezer](walk-in-freezer.md)
 * [Defrost System](defrost-system.md)
 * [HFC Phasedown](hfc-phasedown.md)
@@ -62,6 +63,7 @@
 ## More Topics
 
 * [Multi-Zone Mini-Split System](multi-zone-mini-split-system.md)
+* [Split System Air Conditioner](split-system-air-conditioner.md)
 * [Package Unit Air Conditioner](package-unit-air-conditioner.md)
 * [Aging HVAC Equipment](aging-hvac-equipment.md)
 * [Equipment Sizing](equipment-sizing.md)
