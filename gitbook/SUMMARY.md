@@ -16,6 +16,7 @@
 
 ## Indoor Air Quality
 
+* [Poor Indoor Air Quality](poor-indoor-air-quality.md)
 * [Dirty Air Filter](dirty-air-filter.md)
 
 ## Controls
@@ -31,6 +32,7 @@
 * [System Diagnostics](system-diagnostics.md)
 * [AC Electrical Wiring](ac-electrical-wiring.md)
 * [Electrical Connections](electrical-connections.md)
+* [Refrigerant Recharge](refrigerant-recharge.md)
 
 ## AC Repair
 
