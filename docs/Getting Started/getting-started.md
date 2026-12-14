@@ -15,10 +15,12 @@ Browse the knowledge base articles below.
 * [HVAC System Efficiency Assessment](doc:hvac-system-efficiency-assessment)
 * [Energy Consumption Analysis](doc:energy-consumption-analysis)
 * [Capacitor Testing](doc:capacitor-testing)
+* [Fan Blade Inspection](doc:fan-blade-inspection)
 * [V-Belt Inspection](doc:v-belt-inspection)
 * [Drain Line Clearing](doc:drain-line-clearing)
 * [EPA Refrigerant Management Regulations](doc:epa-refrigerant-management-regulations)
 * [Service Records](doc:service-records)
+* [R-448A](doc:r-448a)
 * [Variable Refrigerant Flow](doc:variable-refrigerant-flow)
 * [Blower Motors](doc:blower-motors)
 * [Line Set](doc:line-set)
@@ -37,6 +39,10 @@ Browse the knowledge base articles below.
 * [Comfort](doc:comfort)
 * [Poulin Cooling A/C and Refrigeration service area in Belleair Beach, FL](doc:serving-belleair-beach-fl)
 * [About this guide](doc:about-this-guide)
+
+## Poulin Cooling A/C and Refrigeration on Google Maps
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m3!3m2!1m1!4s4057692242347042129" title="Poulin Cooling A/C and Refrigeration on Google Maps" width="100%" height="400" frameBorder="0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen></iframe>
 
 ---
 
