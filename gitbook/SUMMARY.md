@@ -10,7 +10,9 @@
 ## Systems & Equipment
 
 * [Florida AC Contractor License](florida-ac-contractor-license.md)
+* [Ductless Mini Split Systems](ductless-mini-split-systems.md)
 * [Variable Refrigerant Flow](variable-refrigerant-flow.md)
+* [Condenser Units](condenser-units.md)
 * [Blower Motors](blower-motors.md)
 * [Residential HVAC](residential-hvac.md)
 
@@ -49,6 +51,7 @@
 
 * [Extended Labor Warranty](extended-labor-warranty.md)
 * [Leak Detection](leak-detection.md)
+* [Florida AC Maintenance Requirements](florida-ac-maintenance-requirements.md)
 * [Coil Cleaning](coil-cleaning.md)
 * [Manufacturer Warranty Requirements](manufacturer-warranty-requirements.md)
 * [Air Conditioner Lifespan](air-conditioner-lifespan.md)
@@ -69,6 +72,7 @@
 * [Package Unit Air Conditioner](package-unit-air-conditioner.md)
 * [Aging HVAC Equipment](aging-hvac-equipment.md)
 * [Equipment Sizing](equipment-sizing.md)
+* [Pressure Testing](pressure-testing.md)
 * [AC Freezing Up](ac-freezing-up.md)
 * [Noise Reduction](noise-reduction.md)
 * [Psychrometric Testing](psychrometric-testing.md)

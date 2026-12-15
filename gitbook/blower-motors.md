@@ -22,9 +22,9 @@ Blower motors in [heat pump systems](https://poulincoolingacandrefrigeration.min
 
 ### How blower motors relate to the broader HVAC system
 
-Blower motors drive air circulation by turning the fan that moves air across the evaporator coil, which places them inside the air handler assembly. The unit sits between the return duct on the inlet side and the supply duct network on the outlet side. [Condenser units](https://poulincoolingacandrefrigeration.mintlify.app/condenser-units) release heat outdoors, yet the blower motor performs the separate task of delivering cooled air from the indoor coil into the occupied space. In the absence of blower motor operation the refrigeration cycle continues in the condenser unit without producing indoor comfort.
+Blower motors drive air circulation by turning the fan that moves air across the evaporator coil, which places them inside the air handler assembly. The unit sits between the return duct on the inlet side and the supply duct network on the outlet side. [Condenser units](condenser-units.md) release heat outdoors, yet the blower motor performs the separate task of delivering cooled air from the indoor coil into the occupied space. In the absence of blower motor operation the refrigeration cycle continues in the condenser unit without producing indoor comfort.
 
-Blower motors in [ductless mini split systems](https://poulincoolingacandrefrigeration.mintlify.app/ductless-mini-split-systems) reside inside the indoor wall-mounted unit and therefore operate without any ductwork while keeping the identical motor-to-fan connection. Systems that employ [variable refrigerant flow](variable-refrigerant-flow.md) technology combine variable-speed blower motors with modulating compressors so airflow and refrigerant flow stay matched, which raises efficiency under partial-load operation.
+Blower motors in [ductless mini split systems](ductless-mini-split-systems.md) reside inside the indoor wall-mounted unit and therefore operate without any ductwork while keeping the identical motor-to-fan connection. Systems that employ [variable refrigerant flow](variable-refrigerant-flow.md) technology combine variable-speed blower motors with modulating compressors so airflow and refrigerant flow stay matched, which raises efficiency under partial-load operation.
 
 ### Common blower motor problems and signs of failure
 
@@ -46,11 +46,11 @@ Blower motors appear in every forced-air HVAC system category, including central
 
 ### Related entities
 
-- [condenser units](https://poulincoolingacandrefrigeration.mintlify.app/condenser-units)
+- [condenser units](condenser-units.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [ductless mini split systems](https://poulincoolingacandrefrigeration.mintlify.app/ductless-mini-split-systems)
+- [ductless mini split systems](ductless-mini-split-systems.md)
 
 - [heat pumps](https://poulincoolingacandrefrigeration.mintlify.app/heat-pumps)
 

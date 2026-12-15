@@ -8,7 +8,7 @@ Variable refrigerant flow represents an HVAC technology that adjusts refrigerant
 
 Variable refrigerant flow functions as an HVAC system that relies on an inverter-driven compressor to adjust refrigerant volume delivered to each indoor air handling unit on a continuous basis. The outdoor condensing unit receives demand signals from all indoor units and changes compressor speed immediately in response. Variable refrigerant flow operates differently from a constant volume system that maintains one fixed output level and cannot adapt to load variations between zones. The approach differs from a single zone system that conditions only one space no matter how many rooms need temperature control.
 
-Variable refrigerant flow falls inside the larger HVAC technology category and appears inside air conditioning systems that need exact multi-zone temperature management. The refrigerant piping network links the outdoor condensing unit to every indoor air handling unit and carries refrigerant whose flow rate shifts constantly according to demand. [Ductless mini split systems](https://poulincoolingacandrefrigeration.mintlify.app/ductless-mini-split-systems) employ the same ductless design yet normally serve one or two zones, whereas variable refrigerant flow expands to support dozens of indoor units on a single refrigerant circuit.
+Variable refrigerant flow falls inside the larger HVAC technology category and appears inside air conditioning systems that need exact multi-zone temperature management. The refrigerant piping network links the outdoor condensing unit to every indoor air handling unit and carries refrigerant whose flow rate shifts constantly according to demand. [Ductless mini split systems](ductless-mini-split-systems.md) employ the same ductless design yet normally serve one or two zones, whereas variable refrigerant flow expands to support dozens of indoor units on a single refrigerant circuit.
 
 ### Measurable attributes of variable refrigerant flow systems
 
@@ -58,7 +58,7 @@ Variable refrigerant flow does not fit every application. Buildings whose refrig
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [ductless mini split systems](https://poulincoolingacandrefrigeration.mintlify.app/ductless-mini-split-systems)
+- [ductless mini split systems](ductless-mini-split-systems.md)
 
 - [air handlers](https://poulincoolingacandrefrigeration.mintlify.app/air-handlers)
 

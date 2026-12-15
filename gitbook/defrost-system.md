@@ -16,7 +16,7 @@ Systems that employ [heat pumps](https://poulincoolingacandrefrigeration.mintlif
 
 ### How the defrost system relates to walk-in freezers and coolers
 
-The defrost system maintains a part-of relationship with walk-in freezers and walk-in coolers. In a walk-in freezer the evaporator coil surface temperature stays well below 32°F in normal operation, so ice formation occurs as a standard condition. The defrost cycle assembly removes that ice load on a schedule to prevent full blockage of the coil. In a walk-in cooler the coil may or may not form ice according to the temperature setpoint and ambient humidity levels; air defrost often meets the need, yet electric defrost appears when conditions require it. The defrost control system links directly to the overall refrigeration circuit. When a defrost cycle begins, the compressor and fans usually stop so all heater energy focuses on frost removal instead of opposing active refrigeration. [Ductless mini split systems](https://poulincoolingacandrefrigeration.mintlify.app/ductless-mini-split-systems) apply comparable coil-defrost logic at the outdoor unit, although the size and use case differ from commercial walk-in equipment.
+The defrost system maintains a part-of relationship with walk-in freezers and walk-in coolers. In a walk-in freezer the evaporator coil surface temperature stays well below 32°F in normal operation, so ice formation occurs as a standard condition. The defrost cycle assembly removes that ice load on a schedule to prevent full blockage of the coil. In a walk-in cooler the coil may or may not form ice according to the temperature setpoint and ambient humidity levels; air defrost often meets the need, yet electric defrost appears when conditions require it. The defrost control system links directly to the overall refrigeration circuit. When a defrost cycle begins, the compressor and fans usually stop so all heater energy focuses on frost removal instead of opposing active refrigeration. [Ductless mini split systems](ductless-mini-split-systems.md) apply comparable coil-defrost logic at the outdoor unit, although the size and use case differ from commercial walk-in equipment.
 
 ### Common walk-in freezer defrost problems and signs of failure
 
@@ -36,7 +36,7 @@ Refrigeration systems that employ [variable refrigerant flow](variable-refrigera
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [ductless mini split systems](https://poulincoolingacandrefrigeration.mintlify.app/ductless-mini-split-systems)
+- [ductless mini split systems](ductless-mini-split-systems.md)
 
 - [heat pumps](https://poulincoolingacandrefrigeration.mintlify.app/heat-pumps)
 

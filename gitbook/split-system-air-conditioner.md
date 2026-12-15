@@ -14,7 +14,7 @@ Split system air conditioner sizing depends on three primary measurable attribut
 
 ### How a split AC relates to the broader air conditioning system category
 
-A split system air conditioner forms one subtype inside the broader air conditioning system category. That category includes ducted central systems, window units and portable units. The clearest contrast appears with a central air conditioning system, which moves conditioned air through a building-wide duct network from a single air handler. [Central air conditioning systems](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-systems) suit homes already built with ductwork. A split AC suits spaces where adding ducts is too costly or structurally difficult. A window air conditioner is a self-contained single-room unit that requires no refrigerant line set but offers no multi-zone flexibility. The ductless mini-split is the most common form of split AC, and [ductless mini split systems](https://poulincoolingacandrefrigeration.mintlify.app/ductless-mini-split-systems) support multiple indoor heads connected to one outdoor compressor, allowing independent temperature control in several rooms from a single outdoor unit.
+A split system air conditioner forms one subtype inside the broader air conditioning system category. That category includes ducted central systems, window units and portable units. The clearest contrast appears with a central air conditioning system, which moves conditioned air through a building-wide duct network from a single air handler. [Central air conditioning systems](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-systems) suit homes already built with ductwork. A split AC suits spaces where adding ducts is too costly or structurally difficult. A window air conditioner is a self-contained single-room unit that requires no refrigerant line set but offers no multi-zone flexibility. The ductless mini-split is the most common form of split AC, and [ductless mini split systems](ductless-mini-split-systems.md) support multiple indoor heads connected to one outdoor compressor, allowing independent temperature control in several rooms from a single outdoor unit.
 
 ### Common problems and signs a split AC unit needs service
 
@@ -44,7 +44,7 @@ Split system air conditioners fit a specific set of installation scenarios where
 
 - [central air conditioning systems](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-systems)
 
-- [ductless mini split systems](https://poulincoolingacandrefrigeration.mintlify.app/ductless-mini-split-systems)
+- [ductless mini split systems](ductless-mini-split-systems.md)
 
 ---
 
