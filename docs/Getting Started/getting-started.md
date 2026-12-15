@@ -8,7 +8,9 @@ Browse the knowledge base articles below.
 
 * [Air Conditioning Contractor](doc:air-conditioning-contractor)
 * [Multi-Zone Mini-Split System](doc:multi-zone-mini-split-system)
+* [Package Unit Air Conditioner](doc:package-unit-air-conditioner)
 * [Extended Labor Warranty](doc:extended-labor-warranty)
+* [AC System Load Calculation](doc:ac-system-load-calculation)
 * [Energy Star Certified AC Units](doc:energy-star-certified-ac-units)
 * [Pressure Testing](doc:pressure-testing)
 * [AC Manufacturer Warranty](doc:ac-manufacturer-warranty)
@@ -20,6 +22,7 @@ Browse the knowledge base articles below.
 * [Drain Line Clearing](doc:drain-line-clearing)
 * [EPA Refrigerant Management Regulations](doc:epa-refrigerant-management-regulations)
 * [Service Records](doc:service-records)
+* [Unit Start-Up and Shutdown Procedures](doc:unit-start-up-and-shutdown-procedures)
 * [R-448A](doc:r-448a)
 * [Variable Refrigerant Flow](doc:variable-refrigerant-flow)
 * [Blower Motors](doc:blower-motors)
