@@ -10,6 +10,7 @@
 ## Systems & Equipment
 
 * [Florida AC Contractor License](florida-ac-contractor-license.md)
+* [Compressor Health Check](compressor-health-check.md)
 * [Ductless Mini Split Systems](ductless-mini-split-systems.md)
 * [Variable Refrigerant Flow](variable-refrigerant-flow.md)
 * [Condenser Units](condenser-units.md)
@@ -28,6 +29,7 @@
 ## Efficiency & Sizing
 
 * [AC System Load Calculation](ac-system-load-calculation.md)
+* [HVAC System Efficiency Assessment](hvac-system-efficiency-assessment.md)
 
 ## Diagnostics & Repairs
 
@@ -59,6 +61,7 @@
 ## Commercial Refrigeration
 
 * [Commercial Refrigeration Repair](commercial-refrigeration-repair.md)
+* [Walk-In Cooler Door Gasket](walk-in-cooler-door-gasket.md)
 * [Walk-In Cooler](walk-in-cooler.md)
 * [Walk-In Freezer](walk-in-freezer.md)
 * [Defrost System](defrost-system.md)
@@ -76,3 +79,4 @@
 * [AC Freezing Up](ac-freezing-up.md)
 * [Noise Reduction](noise-reduction.md)
 * [Psychrometric Testing](psychrometric-testing.md)
+* [HVAC Industry Standards](hvac-industry-standards.md)
