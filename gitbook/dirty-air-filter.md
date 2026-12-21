@@ -28,7 +28,7 @@ A dirty air filter creates distinct symptoms throughout the HVAC system and the 
 
 - **Increased dust on surfaces:** Increased dust accumulation on furniture and surfaces indicates the saturated filter is no longer capturing airborne particles effectively.
 
-- **AC not cooling adequately:** Inadequate cooling results from restricted airflow across the evaporator coil, which reduces the coil's ability to absorb heat. [AC not cooling](https://poulincoolingacandrefrigeration.mintlify.app/ac-not-cooling) is a direct consequence of a severely clogged filter left unaddressed.
+- **AC not cooling adequately:** Inadequate cooling results from restricted airflow across the evaporator coil, which reduces the coil's ability to absorb heat. [AC not cooling](ac-not-cooling.md) is a direct consequence of a severely clogged filter left unaddressed.
 
 ### Where dirty air filter conditions apply
 
@@ -54,7 +54,7 @@ A dirty air filter is a clogged filter media condition caused by accumulated dus
 
 - [poor indoor air quality](poor-indoor-air-quality.md)
 
-- [ac not cooling](https://poulincoolingacandrefrigeration.mintlify.app/ac-not-cooling)
+- [ac not cooling](ac-not-cooling.md)
 
 ---
 

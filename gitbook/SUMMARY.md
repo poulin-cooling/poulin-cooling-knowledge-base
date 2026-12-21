@@ -21,6 +21,7 @@
 
 * [Poor Indoor Air Quality](poor-indoor-air-quality.md)
 * [Dirty Air Filter](dirty-air-filter.md)
+* [UV Lights](uv-lights.md)
 
 ## Controls
 
@@ -36,6 +37,7 @@
 * [System Diagnostics](system-diagnostics.md)
 * [AC Electrical Wiring](ac-electrical-wiring.md)
 * [Electrical Connections](electrical-connections.md)
+* [AC Not Cooling](ac-not-cooling.md)
 * [Refrigerant Recharge](refrigerant-recharge.md)
 
 ## AC Repair
@@ -48,12 +50,14 @@
 * [New Construction AC Installation](new-construction-ac-installation.md)
 * [Contractor AC Installation Warranty](contractor-ac-installation-warranty.md)
 * [System Commissioning](system-commissioning.md)
+* [HVAC Permits](hvac-permits.md)
 
 ## AC Maintenance
 
 * [Extended Labor Warranty](extended-labor-warranty.md)
 * [Leak Detection](leak-detection.md)
 * [Florida AC Maintenance Requirements](florida-ac-maintenance-requirements.md)
+* [Air Conditioning Tune-Up](air-conditioning-tune-up.md)
 * [Coil Cleaning](coil-cleaning.md)
 * [Manufacturer Warranty Requirements](manufacturer-warranty-requirements.md)
 * [Air Conditioner Lifespan](air-conditioner-lifespan.md)
@@ -78,5 +82,6 @@
 * [Pressure Testing](pressure-testing.md)
 * [AC Freezing Up](ac-freezing-up.md)
 * [Noise Reduction](noise-reduction.md)
+* [Annual Maintenance Contract](annual-maintenance-contract.md)
 * [Psychrometric Testing](psychrometric-testing.md)
 * [HVAC Industry Standards](hvac-industry-standards.md)

@@ -34,7 +34,7 @@ Many manufacturers reference an AHRI-matched system in which the outdoor condens
 
 Local [building codes](https://poulincoolingacandrefrigeration.mintlify.app/building-codes) establish the minimum installation standards licensed contractors must meet, and those standards frequently overlap with references that appear in manufacturer written warranties. A code-compliant install supports warranty coverage under the specific written warranty without guaranteeing it.
 
-[HVAC permits](https://poulincoolingacandrefrigeration.mintlify.app/hvac-permits) create an official documentation trail that supports a future warranty claim. Pulling the permit preserves that record when warranty protection becomes relevant.
+[HVAC permits](hvac-permits.md) create an official documentation trail that supports a future warranty claim. Pulling the permit preserves that record when warranty protection becomes relevant.
 
 ### Voided warranty and unregistered equipment
 
@@ -78,7 +78,7 @@ Manufacturer warranty terms differ by manufacturer, model, and state law, and lo
 
 - [building codes](https://poulincoolingacandrefrigeration.mintlify.app/building-codes)
 
-- [hvac permits](https://poulincoolingacandrefrigeration.mintlify.app/hvac-permits)
+- [hvac permits](hvac-permits.md)
 
 ---
 

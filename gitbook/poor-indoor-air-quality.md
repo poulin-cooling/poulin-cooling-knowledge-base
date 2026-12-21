@@ -18,7 +18,7 @@ Poor indoor air quality forces air conditioning systems to move contaminated air
 
 ### Common signs and sources of poor indoor air quality
 
-Poor indoor air quality often produces observable physical signs inside a building prior to any instrument measurements. Frequent visible indicators include ongoing dust buildup on supply registers, visible mold near return vents, stale or chemical smells that become stronger when the air handler operates, and condensation on interior window surfaces. These signs can warrant additional inspection, yet they do not define a specific pollutant level. Instrument readings paired with source evaluation remain necessary before any quantitative determination, since a sign such as settled dust may result from larger particles, filter bypass, air leakage at the boot, surface deposition, construction debris, household activity, or duct material rather than a precise airborne concentration. A [dirty air filter](dirty-air-filter.md) ranks among the most common mechanical causes of increased particulate matter indoors, since a loaded filter allows particles to bypass and return through the supply stream. An [AC not cooling](https://poulincoolingacandrefrigeration.mintlify.app/ac-not-cooling) properly frequently operates with longer run times that draw additional unconditioned outdoor air through building envelope gaps, which brings in more particulates and humidity. The sources of poor indoor air quality include:
+Poor indoor air quality often produces observable physical signs inside a building prior to any instrument measurements. Frequent visible indicators include ongoing dust buildup on supply registers, visible mold near return vents, stale or chemical smells that become stronger when the air handler operates, and condensation on interior window surfaces. These signs can warrant additional inspection, yet they do not define a specific pollutant level. Instrument readings paired with source evaluation remain necessary before any quantitative determination, since a sign such as settled dust may result from larger particles, filter bypass, air leakage at the boot, surface deposition, construction debris, household activity, or duct material rather than a precise airborne concentration. A [dirty air filter](dirty-air-filter.md) ranks among the most common mechanical causes of increased particulate matter indoors, since a loaded filter allows particles to bypass and return through the supply stream. An [AC not cooling](ac-not-cooling.md) properly frequently operates with longer run times that draw additional unconditioned outdoor air through building envelope gaps, which brings in more particulates and humidity. The sources of poor indoor air quality include:
 
 - **Clogged filtration:** Clogged filtration allows PM2.5 particles to bypass the filter media and recirculate through supply ducts.
 
@@ -44,7 +44,7 @@ Poor indoor air quality applies to any occupied indoor space in which mechanical
 
 - [dirty air filter](dirty-air-filter.md)
 
-- [ac not cooling](https://poulincoolingacandrefrigeration.mintlify.app/ac-not-cooling)
+- [ac not cooling](ac-not-cooling.md)
 
 ---
 

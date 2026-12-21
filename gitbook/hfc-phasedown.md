@@ -14,7 +14,7 @@ HFC Phasedown carries three measurable attributes that define its scope and time
 
 ### How HFC phasedown connects to the broader refrigeration and HVAC system
 
-HFC Phasedown governs refrigerant use across the full spectrum of commercial systems, from walk-in coolers and display cases to rooftop package units and split systems. Refrigerant work on any of these systems normally requires EPA Section 608 certification for the handling technician. The phasedown intersects with [building codes](https://poulincoolingacandrefrigeration.mintlify.app/building-codes) at the local and state level, because some lower-GWP alternatives, particularly A2L mildly flammable refrigerants, trigger ventilation and leak-detection requirements that older mechanical rooms were not designed to meet. Permit requirements follow the same logic. Retrofitting a system to a new refrigerant class often constitutes a material change to the refrigerating system, which means [HVAC permits](https://poulincoolingacandrefrigeration.mintlify.app/hvac-permits) may apply before work begins. Refrigerant transitions in commercial systems require attention to these code intersections so that retrofits avoid compliance gaps after completion. Scheduling and service questions for the area go through [Poulin Cooling](https://maps.app.goo.gl/Lw4GWiBkPLsiEDMN8).
+HFC Phasedown governs refrigerant use across the full spectrum of commercial systems, from walk-in coolers and display cases to rooftop package units and split systems. Refrigerant work on any of these systems normally requires EPA Section 608 certification for the handling technician. The phasedown intersects with [building codes](https://poulincoolingacandrefrigeration.mintlify.app/building-codes) at the local and state level, because some lower-GWP alternatives, particularly A2L mildly flammable refrigerants, trigger ventilation and leak-detection requirements that older mechanical rooms were not designed to meet. Permit requirements follow the same logic. Retrofitting a system to a new refrigerant class often constitutes a material change to the refrigerating system, which means [HVAC permits](hvac-permits.md) may apply before work begins. Refrigerant transitions in commercial systems require attention to these code intersections so that retrofits avoid compliance gaps after completion. Scheduling and service questions for the area go through [Poulin Cooling](https://maps.app.goo.gl/Lw4GWiBkPLsiEDMN8).
 
 ### What opposes HFC phasedown: legacy refrigerant reliance
 
@@ -32,7 +32,7 @@ HFC Phasedown applies to any commercial or industrial system that uses a regulat
 
 - [building codes](https://poulincoolingacandrefrigeration.mintlify.app/building-codes)
 
-- [hvac permits](https://poulincoolingacandrefrigeration.mintlify.app/hvac-permits)
+- [hvac permits](hvac-permits.md)
 
 - [manufacturer warranty requirements](manufacturer-warranty-requirements.md)
 
