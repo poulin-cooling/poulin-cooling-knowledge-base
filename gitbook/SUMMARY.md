@@ -37,11 +37,14 @@
 * [System Diagnostics](system-diagnostics.md)
 * [AC Electrical Wiring](ac-electrical-wiring.md)
 * [Electrical Connections](electrical-connections.md)
+* [Drain Line Clearing](drain-line-clearing.md)
 * [AC Not Cooling](ac-not-cooling.md)
 * [Refrigerant Recharge](refrigerant-recharge.md)
 
 ## AC Repair
 
+* [AC Repair](ac-repair.md)
+* [Warranty Coverage for AC Repair](warranty-coverage-for-ac-repair.md)
 * [Contactor Inspection](contactor-inspection.md)
 * [Capacitor Failure](capacitor-failure.md)
 
@@ -60,6 +63,7 @@
 * [Air Conditioning Tune-Up](air-conditioning-tune-up.md)
 * [Coil Cleaning](coil-cleaning.md)
 * [Manufacturer Warranty Requirements](manufacturer-warranty-requirements.md)
+* [HVAC Maintenance Plans](hvac-maintenance-plans.md)
 * [Air Conditioner Lifespan](air-conditioner-lifespan.md)
 
 ## Commercial Refrigeration

@@ -10,7 +10,7 @@ Commercial refrigeration repair forms one category of Refrigeration Service and 
 
 ### How commercial refrigeration repair differs from AC repair
 
-Commercial refrigeration repair stands apart from air conditioning work despite shared use of refrigerant circuits and compressors. AC systems remove heat from occupied spaces to hold comfort temperatures near 70°F, the primary concern of standard [AC repair](https://poulincoolingacandrefrigeration.mintlify.app/ac-repair). Commercial refrigeration systems maintain product temperatures from 35°F in walk-in coolers down to 0°F or lower in freezers and run continuously instead of cycling on and off. Diagnosis steps, component ratings, and approved refrigerants differ between the categories. A technician qualified on [central air conditioning systems](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-systems) and commercial refrigeration applies related skills to distinct temperature and runtime requirements.
+Commercial refrigeration repair stands apart from air conditioning work despite shared use of refrigerant circuits and compressors. AC systems remove heat from occupied spaces to hold comfort temperatures near 70°F, the primary concern of standard [AC repair](ac-repair.md). Commercial refrigeration systems maintain product temperatures from 35°F in walk-in coolers down to 0°F or lower in freezers and run continuously instead of cycling on and off. Diagnosis steps, component ratings, and approved refrigerants differ between the categories. A technician qualified on [central air conditioning systems](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-systems) and commercial refrigeration applies related skills to distinct temperature and runtime requirements.
 
 ### Equipment types covered by commercial fridge repair
 
@@ -60,7 +60,7 @@ Restaurant refrigeration service accounts for the largest share of calls. Commer
 
 - [central air conditioning systems](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-systems)
 
-- [ac repair](https://poulincoolingacandrefrigeration.mintlify.app/ac-repair)
+- [ac repair](ac-repair.md)
 
 ---
 

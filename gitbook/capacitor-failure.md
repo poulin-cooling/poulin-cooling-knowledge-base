@@ -6,7 +6,7 @@ Capacitor failure occurs when a run or start capacitor loses its ability to stor
 
 ### What capacitor failure is and how it differs from a healthy capacitor
 
-Capacitor failure exists when a capacitor can no longer maintain its rated capacitance, which is measured in microfarads (µF). A healthy capacitor shows a reading within roughly five percent of its rated value on a capacitance meter. A weak capacitor falls outside that tolerance range, while a blown capacitor measures near zero or shows an open circuit. The difference determines whether a unit starts its compressor and fan motors within seconds or instead hums, trips a breaker, or refuses to start. Rated capacitance serves as the first value every technician verifies during an [AC repair](https://poulincoolingacandrefrigeration.mintlify.app/ac-repair) diagnosis.
+Capacitor failure exists when a capacitor can no longer maintain its rated capacitance, which is measured in microfarads (µF). A healthy capacitor shows a reading within roughly five percent of its rated value on a capacitance meter. A weak capacitor falls outside that tolerance range, while a blown capacitor measures near zero or shows an open circuit. The difference determines whether a unit starts its compressor and fan motors within seconds or instead hums, trips a breaker, or refuses to start. Rated capacitance serves as the first value every technician verifies during an [AC repair](ac-repair.md) diagnosis.
 
 ### Measurable attributes of capacitor failure
 
@@ -50,7 +50,7 @@ Equipment type determines the initial focus of the technician. Knowledge of the 
 
 ### Related entities
 
-- [AC repair](https://poulincoolingacandrefrigeration.mintlify.app/ac-repair)
+- [AC repair](ac-repair.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 

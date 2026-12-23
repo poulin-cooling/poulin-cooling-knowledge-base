@@ -2,7 +2,7 @@
 
 ## Refrigerant recharge in Clearwater
 
-Refrigerant recharge, called an AC recharge or freon recharge, restores an air conditioning system to the manufacturer-specified charge level once a confirmed leak has received repair. The procedure counts as one form of [HVAC repair procedure](https://poulincoolingacandrefrigeration.mintlify.app/ac-repair) rather than any standalone maintenance task. A refrigerant refill performed without first locating and sealing the leak delivers only a temporary fix. The charge drops again while the original damage remains active.
+Refrigerant recharge, called an AC recharge or freon recharge, restores an air conditioning system to the manufacturer-specified charge level once a confirmed leak has received repair. The procedure counts as one form of [HVAC repair procedure](ac-repair.md) rather than any standalone maintenance task. A refrigerant refill performed without first locating and sealing the leak delivers only a temporary fix. The charge drops again while the original damage remains active.
 
 ### What refrigerant recharge is and what it is not
 
@@ -48,7 +48,7 @@ Refrigerant recharge applies to central split systems, package units, mini-split
 
 ### Related entities
 
-- [AC repair](https://poulincoolingacandrefrigeration.mintlify.app/ac-repair)
+- [AC repair](ac-repair.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
