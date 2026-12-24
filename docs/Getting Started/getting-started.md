@@ -30,6 +30,7 @@ Browse the knowledge base articles below.
 * [Maintenance Tune-Up](doc:maintenance-tune-up)
 * [Digital Temperature Controller](doc:digital-temperature-controller)
 * [R-448A](doc:r-448a)
+* [ASHRAE 15 Safety Standard](doc:ashrae-15-safety-standard)
 * [Ductless Mini Split Systems](doc:ductless-mini-split-systems)
 * [Variable Refrigerant Flow](doc:variable-refrigerant-flow)
 * [Blower Motors](doc:blower-motors)
