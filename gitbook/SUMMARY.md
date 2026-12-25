@@ -31,6 +31,8 @@
 
 * [AC System Load Calculation](ac-system-load-calculation.md)
 * [HVAC System Efficiency Assessment](hvac-system-efficiency-assessment.md)
+* [Cooling Efficiency](cooling-efficiency.md)
+* [HVAC System Energy Management](hvac-system-energy-management.md)
 
 ## Diagnostics & Repairs
 
@@ -83,9 +85,11 @@
 * [Package Unit Air Conditioner](package-unit-air-conditioner.md)
 * [Aging HVAC Equipment](aging-hvac-equipment.md)
 * [Equipment Sizing](equipment-sizing.md)
+* [Energy Star Certified AC Units](energy-star-certified-ac-units.md)
 * [Pressure Testing](pressure-testing.md)
 * [AC Freezing Up](ac-freezing-up.md)
 * [Noise Reduction](noise-reduction.md)
 * [Annual Maintenance Contract](annual-maintenance-contract.md)
 * [Psychrometric Testing](psychrometric-testing.md)
+* [Fan Blade Inspection](fan-blade-inspection.md)
 * [HVAC Industry Standards](hvac-industry-standards.md)

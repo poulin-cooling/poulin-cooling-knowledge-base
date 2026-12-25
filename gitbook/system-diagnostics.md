@@ -16,7 +16,7 @@ System diagnostics serves as a troubleshooting process for HVAC equipment. It fo
 
 System diagnostics generates three primary measurable outputs that establish the quality and completeness of the evaluation. Diagnostic accuracy equals the percentage of faults identified correctly in one pass. Completion time equals the minutes elapsed from initial connection to a documented fault conclusion. Data points measured equals the total number of individual parameters recorded during the evaluation.
 
-Higher data point counts improve diagnostic accuracy because additional parameters narrow the range of possible fault sources. An evaluation limited to supply air temperature reveals fewer potential faults than one that simultaneously records suction pressure, discharge pressure, superheat, subcooling, amperage draw, and voltage at the disconnect. [Cooling efficiency](https://poulincoolingacandrefrigeration.mintlify.app/cooling-efficiency) readings, such as the system's actual sensible heat ratio compared with its rated value, rank among the most useful data points gathered in a full diagnostic pass.
+Higher data point counts improve diagnostic accuracy because additional parameters narrow the range of possible fault sources. An evaluation limited to supply air temperature reveals fewer potential faults than one that simultaneously records suction pressure, discharge pressure, superheat, subcooling, amperage draw, and voltage at the disconnect. [Cooling efficiency](cooling-efficiency.md) readings, such as the system's actual sensible heat ratio compared with its rated value, rank among the most useful data points gathered in a full diagnostic pass.
 
 Completion time depends on system complexity. A single-zone residential split system takes less time to evaluate than a multi-zone commercial system that uses variable refrigerant flow. Technicians performing a diagnostic normally document measured values on site, and this written record shows the system's condition at the time of the visit. Scheduling and service questions for the area route through [Poulin Cooling](https://sl.bing.net/fYIbKWWwrGS).
 
@@ -24,7 +24,7 @@ Completion time depends on system complexity. A single-zone residential split sy
 
 System diagnostics functions on HVAC equipment as the decision point that determines continued operation versus repair. The diagnostic outcome indicates whether a repair remains cost-effective or whether full system replacement provides the appropriate recommendation. Absent a completed diagnostic, repair choices rest on assumption instead of measured data and raise the chance of replacing a working component while the true fault remains.
 
-System diagnostics links directly to [HVAC system energy management](https://poulincoolingacandrefrigeration.mintlify.app/hvac-system-energy-management) because equipment operating with an undetected fault uses more electricity per unit of cooling than equipment that stays inside specification. A compressor running with low refrigerant charge, for instance, draws higher amperage while producing lower capacity and increases the energy cost per cooling hour with no obvious symptom for the occupant.
+System diagnostics links directly to [HVAC system energy management](hvac-system-energy-management.md) because equipment operating with an undetected fault uses more electricity per unit of cooling than equipment that stays inside specification. A compressor running with low refrigerant charge, for instance, draws higher amperage while producing lower capacity and increases the energy cost per cooling hour with no obvious symptom for the occupant.
 
 The diagnostic process supplies information for load calculation work. A [Manual J load calculation](https://poulincoolingacandrefrigeration.mintlify.app/manual-j) determines the correct system capacity for a specific structure. System diagnostics verifies whether the installed equipment delivers that capacity. Together the two procedures supply the measurement foundation for HVAC system evaluation in Clearwater.
 
@@ -54,9 +54,9 @@ Local scheduling and service details are available from [Poulin Cooling A/C and 
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [cooling efficiency](https://poulincoolingacandrefrigeration.mintlify.app/cooling-efficiency)
+- [cooling efficiency](cooling-efficiency.md)
 
-- [hvac system energy management](https://poulincoolingacandrefrigeration.mintlify.app/hvac-system-energy-management)
+- [hvac system energy management](hvac-system-energy-management.md)
 
 ---
 
