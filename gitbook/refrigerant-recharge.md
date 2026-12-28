@@ -8,7 +8,7 @@ Refrigerant recharge, called an AC recharge or freon recharge, restores an air c
 
 Refrigerant recharge consists of the controlled addition of refrigerant that returns a system to the charge level listed on the unit nameplate. The manufacturer sets that specification in pounds according to the system's tonnage. Refrigerant does not deplete through normal operation the way engine oil does. A low charge indicates that a leak exists. Recharging without first repairing the leak fails to solve the issue. The action simply defers the loss of refrigerant.
 
-An undercharged system transfers heat with reduced efficiency. The evaporator coil drops below intended temperature, ice develops on the coil, airflow decreases, and the compressor operates under excess strain. Continued operation under those conditions shortens compressor life. [Compressor replacement](https://poulincoolingacandrefrigeration.mintlify.app/compressor-replacement) ranks among the most involved repairs performed on any AC system, which makes early detection of low charge important.
+An undercharged system transfers heat with reduced efficiency. The evaporator coil drops below intended temperature, ice develops on the coil, airflow decreases, and the compressor operates under excess strain. Continued operation under those conditions shortens compressor life. [Compressor replacement](compressor-replacement.md) ranks among the most involved repairs performed on any AC system, which makes early detection of low charge important.
 
 ### Measurable attributes of a refrigerant recharge
 
@@ -52,7 +52,7 @@ Refrigerant recharge applies to central split systems, package units, mini-split
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [compressor replacement](https://poulincoolingacandrefrigeration.mintlify.app/compressor-replacement)
+- [compressor replacement](compressor-replacement.md)
 
 ---
 

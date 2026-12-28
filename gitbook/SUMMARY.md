@@ -41,6 +41,8 @@
 * [Electrical Connections](electrical-connections.md)
 * [Drain Line Clearing](drain-line-clearing.md)
 * [AC Not Cooling](ac-not-cooling.md)
+* [Preventative Maintenance](preventative-maintenance.md)
+* [Compressor Replacement](compressor-replacement.md)
 * [Refrigerant Recharge](refrigerant-recharge.md)
 
 ## AC Repair

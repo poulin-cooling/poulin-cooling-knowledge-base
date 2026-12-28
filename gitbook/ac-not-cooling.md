@@ -38,7 +38,7 @@ Drainage failure forms a secondary cause of AC not cooling. [Clogged drain lines
 
 AC not cooling appears as a downstream condition that originates from failures in upstream system components. The refrigerant circuit, the airflow path, and the electrical control system each contribute to the cooling output generated at the evaporator coil. A failure inside any one of these 3 subsystems creates the AC not cooling condition at the output stage.
 
-AC not cooling calls for [preventative maintenance](https://poulincoolingacandrefrigeration.mintlify.app/preventative-maintenance) as the main upstream protection. Scheduled maintenance identifies low refrigerant pressure, restricted airflow, and early compressor wear before any of these issues reduce the evaporator coil temperature split below 15°F. Systems that undergo annual preventative maintenance keep discharge air temperature inside 2°F to 3°F of the thermostat set point throughout the entire cooling season.
+AC not cooling calls for [preventative maintenance](preventative-maintenance.md) as the main upstream protection. Scheduled maintenance identifies low refrigerant pressure, restricted airflow, and early compressor wear before any of these issues reduce the evaporator coil temperature split below 15°F. Systems that undergo annual preventative maintenance keep discharge air temperature inside 2°F to 3°F of the thermostat set point throughout the entire cooling season.
 
 AC not cooling left unaddressed produces compressor damage inside one to two cooling seasons. The compressor runs without completing a refrigeration cycle, overheats the motor windings, and sustains permanent failure. Compressor replacement carries a substantially higher cost than refrigerant recharge or airflow correction and therefore makes early diagnosis the lowest-cost path to resolution.
 
@@ -56,7 +56,7 @@ AC not cooling occurs when an air conditioner runs but cannot reduce indoor temp
 
 ### Related entities
 
-- [preventative maintenance](https://poulincoolingacandrefrigeration.mintlify.app/preventative-maintenance)
+- [preventative maintenance](preventative-maintenance.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
