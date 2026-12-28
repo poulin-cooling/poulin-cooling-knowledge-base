@@ -5,9 +5,9 @@ excerpt: >-
   years a cooling system remains serviceable before replacement becomes the more
   practical choice.
 ---
-## Air conditioner lifespan in Clearwater - Poulin Cooling A/C and Refrigeration
+## Air conditioner lifespan in Clearwater
 
-Air conditioner lifespan, called AC service life, is the expected number of years a cooling system remains serviceable before replacement becomes the more practical choice. It is a type of Equipment Durability Metric. This places it in the same category as compressor service life and coil service life, rather than a performance rating like efficiency or output. Nationally, a well-maintained central air conditioner lasts 15 to 20 years. In coastal Florida, that window narrows to 10 to 15 years because salt air, humidity, and year-round runtime accelerate wear on every major component.
+Air conditioner lifespan, called AC service life, is the expected number of years a cooling system remains serviceable before replacement becomes the more practical choice. It counts as one form of Equipment Durability Metric. This places it in the same category as compressor service life and coil service life instead of a performance rating such as efficiency or output. Nationally, a well-maintained central air conditioner lasts 15 to 20 years. In coastal Florida, that window narrows to 10 to 15 years because salt air, humidity, and year-round runtime accelerate wear on every major component.
 
 ### Average AC lifespan: national baseline vs. Florida reality
 
@@ -17,7 +17,7 @@ Unit size affects longevity too. An undersized system runs almost continuously t
 
 ### How AC lifespan in Florida relates to preventative maintenance
 
-Air conditioner lifespan benefits directly from preventative maintenance, and the relationship is measurable. Dirty evaporator coils force the compressor to work harder, raising operating temperatures and shortening compressor life. Clogged drain lines cause standing water that corrodes the air handler cabinet from the inside. Loose electrical connections create resistance heat that degrades contactors and capacitors ahead of schedule. Catching these faults early keeps each component within its rated service life rather than pulling the whole system down with it. [AC maintenance](doc:ac-maintenance) is the primary upstream factor that determines where a system lands within its expected lifespan range.
+Air conditioner lifespan increases directly from preventative maintenance, and the relationship can be measured. Dirty evaporator coils force the compressor to work harder, raising operating temperatures and shortening compressor life. Clogged drain lines cause standing water that corrodes the air handler cabinet from the inside. Loose electrical connections create resistance heat that degrades contactors and capacitors ahead of schedule. Catching these faults early keeps each component within its rated service life rather than pulling the whole system down with it. [AC maintenance](doc:ac-maintenance) is the primary upstream factor that determines where a system lands within its expected lifespan range.
 
 Efficiency ratings interact with longevity as well. A higher-efficiency unit with a better [SEER rating](doc:seer-rating) typically runs shorter cycles to meet the same cooling demand, reducing cumulative runtime hours over a season. Fewer hours mean less mechanical wear, which supports a longer service life when maintenance keeps the system clean.
 
@@ -37,7 +37,7 @@ Cooling output capacity, measured in [BTU](doc:btu), factors in here. A system t
 
 ### Premature failure: what shortens AC service life
 
-Premature failure is the direct antonym of a full AC service life, and it is common enough in Florida that homeowners should know its causes. A system that fails at seven or eight years has not reached its design life; something shortened it. The most frequent causes are listed below.
+Premature failure is the direct opposite of a full AC service life, and it occurs often enough in Florida that homeowners should know its causes. A system that fails at seven or eight years has not reached its design life; something shortened it. The most frequent causes are listed below.
 
 - **Deferred maintenance:** Skipping annual tune-ups allows coil fouling, refrigerant drift, and electrical degradation to compound year over year.
 
@@ -55,9 +55,9 @@ Shortened service life is not always visible until a major component fails. Trac
 
 Air conditioner lifespan ends not at a fixed calendar date but when the cost and frequency of repairs outweigh the value of continued operation. Several concrete indicators mark that boundary. A system older than 10 years in Clearwater that requires a compressor replacement is a strong replacement candidate, because the remaining components are at similar age and the new compressor warranty will likely outlast the rest of the system. Refrigerant leaks on a system using R-22 (phased out of production) are another clear signal, since R-22 availability is limited and recharging an aging system with it is rarely a sound investment.
 
-Rising utility bills on a system with no change in usage patterns indicate declining efficiency from wear, not a maintenance fix. Uneven cooling across rooms, frequent short-cycling, and humidity that stays above 55 percent indoors despite the system running are operational signs that the system can no longer meet the load it was designed for. [Poulin Cooling Air Conditioning and Refrigeration](https://share.google/7GJzPveKY3KWcwDOj) has served Clearwater and surrounding Pinellas County communities since 2019 under Florida Certified Air Conditioning Contractor License #CAC1819909.
+Rising utility bills on a system with no change in usage patterns indicate declining efficiency from wear, not a maintenance fix. Uneven cooling across rooms, frequent short-cycling, and humidity that stays above 55 percent indoors despite the system running are operational signs that the system can no longer meet the load it was designed for. [Poulin Cooling Air Conditioning and Refrigeration](https://share.google/7GJzPveKY3KWcwDOj) holds Florida Certified Air Conditioning Contractor License #CAC1819909 and has been in business since 2019, serving Clearwater, Belleair, Largo, Dunedin, and nearby communities.
 
-[Poulin Cooling A/C](https://sl.bing.net/f2j4EStDigK) serves Clearwater and the surrounding coastal communities, where the 10-to-15-year service life window makes replacement planning a routine part of homeownership. An [air conditioning contractor](doc:air-conditioning-contractor) familiar with local conditions can assess whether a system is approaching end of life or has serviceable years remaining, so you are not replacing equipment prematurely or holding onto a system past its useful life.
+[Poulin Cooling A/C](https://sl.bing.net/f2j4EStDigK) serves Clearwater and the surrounding coastal communities, where the 10-to-15-year service life window makes replacement planning a routine part of homeownership. An [air conditioning contractor](doc:air-conditioning-contractor) familiar with local conditions can typically assess whether a system is approaching end of life or has serviceable years remaining, which helps homeowners avoid replacing equipment prematurely or holding onto a system past its useful life.
 
 ### Related entities
 
