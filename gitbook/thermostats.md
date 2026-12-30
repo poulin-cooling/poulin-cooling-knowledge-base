@@ -20,7 +20,7 @@ Depending on context, thermostats receive the names temperature controls, climat
 
 Thermostats carry a set of defined specifications that establish compatibility with specific HVAC equipment. Their standard operating temperature range covers -10°F to 120°F, which includes all typical indoor and outdoor conditions present in Clearwater, FL. Display formats come in digital or analog versions. Digital displays present exact degree values while analog displays rely on a dial or bimetal mechanism. Advanced models support programming up to 7-day scheduling that creates a separate temperature schedule for each day of the week.
 
-A [programmable thermostat](https://poulincoolingacandrefrigeration.mintlify.app/programmable-thermostat) applies 7-day scheduling to establish separate temperature profiles for occupied and unoccupied times, which shortens runtime when the space sits empty. Installers must match the thermostat’s voltage, wire count, and staging requirements to the connected system before mounting. [Poulin Cooling](https://sl.bing.net/dyZ05RDKzPE) manages scheduling and service information for the region.
+A [programmable thermostat](programmable-thermostat.md) applies 7-day scheduling to establish separate temperature profiles for occupied and unoccupied times, which shortens runtime when the space sits empty. Installers must match the thermostat’s voltage, wire count, and staging requirements to the connected system before mounting. [Poulin Cooling](https://sl.bing.net/dyZ05RDKzPE) manages scheduling and service information for the region.
 
 ### How thermostats connect to the broader HVAC system
 
@@ -56,7 +56,7 @@ A thermostat is a temperature control device that automatically regulates HVAC s
 
 ### Related entities
 
-- [programmable thermostat](https://poulincoolingacandrefrigeration.mintlify.app/programmable-thermostat)
+- [programmable thermostat](programmable-thermostat.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 

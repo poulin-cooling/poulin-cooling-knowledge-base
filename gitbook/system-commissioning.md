@@ -6,7 +6,7 @@ System commissioning, known as startup and checkout, serves as the post-installa
 
 ### What system commissioning measures and verifies
 
-System commissioning records the four variables that decide whether an AC system will perform reliably: refrigerant charge, airflow in cubic feet per minute, electrical draw in amps, and controls operation. Each variable carries a manufacturer-specified target value. The technician records the actual reading against that target. Commissioning typically measures refrigerant charge, airflow, electrical draw, and controls operation against manufacturer-specified targets at the end of an [AC installation](https://poulincoolingacandrefrigeration.mintlify.app/ac-installation) as a final quality gate. Readings that fall outside specification receive correction before the job closes.
+System commissioning records the four variables that decide whether an AC system will perform reliably: refrigerant charge, airflow in cubic feet per minute, electrical draw in amps, and controls operation. Each variable carries a manufacturer-specified target value. The technician records the actual reading against that target. Commissioning typically measures refrigerant charge, airflow, electrical draw, and controls operation against manufacturer-specified targets at the end of an [AC installation](ac-installation.md) as a final quality gate. Readings that fall outside specification receive correction before the job closes.
 
 - **Superheat and subcooling:** Superheat and subcooling readings confirm the refrigerant charge matches the system type. Fixed-orifice systems rely on superheat; TXV systems rely on subcooling. Target values appear in degrees Fahrenheit and change with outdoor temperature and indoor wet-bulb conditions. The technician therefore records both values at the time of startup.
 
@@ -42,7 +42,7 @@ Federal regulations prohibit venting refrigerants during charging or recovery. R
 
 ### Related entities
 
-- [AC installation](https://poulincoolingacandrefrigeration.mintlify.app/ac-installation)
+- [AC installation](ac-installation.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 

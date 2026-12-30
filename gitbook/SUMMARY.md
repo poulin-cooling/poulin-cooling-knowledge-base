@@ -25,12 +25,14 @@
 
 ## Controls
 
+* [Programmable Thermostat](programmable-thermostat.md)
 * [Thermostats](thermostats.md)
 
 ## Efficiency & Sizing
 
 * [AC System Load Calculation](ac-system-load-calculation.md)
 * [HVAC System Efficiency Assessment](hvac-system-efficiency-assessment.md)
+* [High Energy Bills](high-energy-bills.md)
 * [Cooling Efficiency](cooling-efficiency.md)
 * [HVAC System Energy Management](hvac-system-energy-management.md)
 
@@ -51,9 +53,11 @@
 * [Warranty Coverage for AC Repair](warranty-coverage-for-ac-repair.md)
 * [Contactor Inspection](contactor-inspection.md)
 * [Capacitor Failure](capacitor-failure.md)
+* [AC Not Turning On](ac-not-turning-on.md)
 
 ## AC Installation
 
+* [AC Installation](ac-installation.md)
 * [New Construction AC Installation](new-construction-ac-installation.md)
 * [Contractor AC Installation Warranty](contractor-ac-installation-warranty.md)
 * [System Commissioning](system-commissioning.md)
@@ -95,3 +99,4 @@
 * [Psychrometric Testing](psychrometric-testing.md)
 * [Fan Blade Inspection](fan-blade-inspection.md)
 * [HVAC Industry Standards](hvac-industry-standards.md)
+* [Strip Curtains](strip-curtains.md)

@@ -22,7 +22,7 @@ HVAC permits possess three measurable attributes that determine how the process 
 
 ### How HVAC permits relate to AC installation and building codes
 
-HVAC permits control AC installation directly. No licensed contractor may legally start an [AC installation](https://poulincoolingacandrefrigeration.mintlify.app/ac-installation) or new system replacement in Clearwater without an active permit on file. The permit application lists the equipment model, the property address, and the contractor's license number, thereby connecting all three elements within the public record.
+HVAC permits control AC installation directly. No licensed contractor may legally start an [AC installation](ac-installation.md) or new system replacement in Clearwater without an active permit on file. The permit application lists the equipment model, the property address, and the contractor's license number, thereby connecting all three elements within the public record.
 
 HVAC permits are required under [building codes](https://poulincoolingacandrefrigeration.mintlify.app/building-codes) that establish the minimum performance and safety standards the permitted work must satisfy. The permit functions as the enforcement tool while the building code supplies the standard under enforcement. Florida follows the Florida Building Code, which adopts and amends the International Mechanical Code and the National Electrical Code on a statewide basis. Local jurisdictions such as Clearwater adopt the state code and may introduce their own local amendments.
 
@@ -64,7 +64,7 @@ Timeline varies with the issuing authority's current workload and whether the ap
 
 ### Related entities
 
-- [AC installation](https://poulincoolingacandrefrigeration.mintlify.app/ac-installation)
+- [AC installation](ac-installation.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
