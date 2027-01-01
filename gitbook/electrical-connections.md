@@ -52,7 +52,7 @@ Wiring connections form a regular element of work in air conditioning, heating, 
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

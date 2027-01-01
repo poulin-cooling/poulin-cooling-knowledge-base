@@ -6,7 +6,7 @@ Construction Phase HVAC Installation, known as New Construction AC Installation,
 
 ### What new construction AC installation is
 
-New Construction AC Installation consists of the design, placement, and commissioning of a cooling system inside an unoccupied building, with tasks divided across two distinct building phases known as rough-in and trim-out. Rough-in includes ductwork layout, line set runs, and electrical stub-outs finished before drywall closes the walls. Trim-out includes equipment mounting, refrigerant charging, and thermostat wiring after the interior reaches a finished state. Split-systems and mini-splits represent the most common system types placed in new residential construction, although packaged units appear on slab-on-grade projects where attic space is limited. Open walls during rough-in allow a contractor to route ducts and line sets along optimal paths instead of fishing through finished cavities. [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) follows the identical two-phase sequence and remains the most frequently specified system type on new single-family homes in Clearwater.
+New Construction AC Installation consists of the design, placement, and commissioning of a cooling system inside an unoccupied building, with tasks divided across two distinct building phases known as rough-in and trim-out. Rough-in includes ductwork layout, line set runs, and electrical stub-outs finished before drywall closes the walls. Trim-out includes equipment mounting, refrigerant charging, and thermostat wiring after the interior reaches a finished state. Split-systems and mini-splits represent the most common system types placed in new residential construction, although packaged units appear on slab-on-grade projects where attic space is limited. Open walls during rough-in allow a contractor to route ducts and line sets along optimal paths instead of fishing through finished cavities. [Central air conditioning installation](central-air-conditioning-installation.md) follows the identical two-phase sequence and remains the most frequently specified system type on new single-family homes in Clearwater.
 
 ### Measurable attributes of new construction AC installation
 
@@ -54,7 +54,7 @@ A new construction HVAC installation checklist identifies the tasks and sign-off
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [ac unit replacement](https://poulincoolingacandrefrigeration.mintlify.app/ac-unit-replacement)
 

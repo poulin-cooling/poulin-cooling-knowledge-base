@@ -26,7 +26,7 @@ The attributes below list the primary measurable values used for multi-zone mini
 
 ### How a multi-zone mini-split system relates to the broader HVAC category
 
-A multi-zone mini-split system forms a subtype within the ductless mini-split system category, which belongs to the larger ductless HVAC family. Its nearest counterpart is the single-zone mini-split system, which pairs one outdoor unit with one indoor air handler to serve a single room or open area. The multi-zone model expands this design by using a multi-port condenser that supports independent refrigerant circuits. In comparison, a central air conditioning system uses one air handler and a duct network to deliver air at a uniform temperature with no room-level control. Multi-zone ductless installation works for home additions, older buildings without existing ducts, and locations where independent zone control carries greater priority than uniform temperature. In new construction, the decision between system types follows the floor plan and the owner’s efficiency goals. Many homeowners choose [new construction AC installation](new-construction-ac-installation.md) methods that include multi-zone ductless layouts when architects seek to eliminate duct chase space or when separate home wings experience different occupancy schedules. [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) remains the preferred option for homes that already contain ductwork.
+A multi-zone mini-split system forms a subtype within the ductless mini-split system category, which belongs to the larger ductless HVAC family. Its nearest counterpart is the single-zone mini-split system, which pairs one outdoor unit with one indoor air handler to serve a single room or open area. The multi-zone model expands this design by using a multi-port condenser that supports independent refrigerant circuits. In comparison, a central air conditioning system uses one air handler and a duct network to deliver air at a uniform temperature with no room-level control. Multi-zone ductless installation works for home additions, older buildings without existing ducts, and locations where independent zone control carries greater priority than uniform temperature. In new construction, the decision between system types follows the floor plan and the owner’s efficiency goals. Many homeowners choose [new construction AC installation](new-construction-ac-installation.md) methods that include multi-zone ductless layouts when architects seek to eliminate duct chase space or when separate home wings experience different occupancy schedules. [Central air conditioning installation](central-air-conditioning-installation.md) remains the preferred option for homes that already contain ductwork.
 
 ### Common problems and signs a multi-zone mini-split system needs service
 
@@ -42,7 +42,7 @@ Multi-zone mini-split systems suit buildings that require independent temperatur
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

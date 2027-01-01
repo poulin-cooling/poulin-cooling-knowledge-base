@@ -28,7 +28,7 @@ Psychrometric testing produces six primary measurements. Each measurement answer
 
 Psychrometric testing connects directly to AC system diagnosis. The measurements supply the inputs on which every other diagnostic step depends. Refrigerant charge verification, airflow balancing, and coil performance checks all require accurate air property data before a technician can reach a valid conclusion. A system that tests within refrigerant pressure spec but shows a wet bulb temperature split outside the expected range still has a problem. Psychrometric data identifies that condition. Technicians rely on psychrometric measurements during [system diagnostics](system-diagnostics.md). [AC maintenance](https://poulincoolingacandrefrigeration.mintlify.app/ac-maintenance) procedures incorporate the same air property data.
 
-The connection to installation remains equally direct. See [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation). The identical principle holds for [new construction AC installation](new-construction-ac-installation.md). In those projects duct systems are often sealed inside walls before any occupant load appears, which leaves measurement as the single method available to verify performance.
+The connection to installation remains equally direct. See [Central air conditioning installation](central-air-conditioning-installation.md). The identical principle holds for [new construction AC installation](new-construction-ac-installation.md). In those projects duct systems are often sealed inside walls before any occupant load appears, which leaves measurement as the single method available to verify performance.
 
 An [air conditioning contractor](air-conditioning-contractor.md) who omits HVAC air measurement at commissioning depends on equipment spec sheets instead of actual building conditions. Those conditions frequently differ from design assumptions by a meaningful margin. [Poulin Cooling A/C and Refrigeration](https://sl.bing.net/j3V8kQ742CW) provides emergency service calls 7:00am-10:00pm with after-hours emergency services available.
 
@@ -60,7 +60,7 @@ Psychrometric testing for air conditioning supplies a standard method to confirm
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

@@ -18,7 +18,7 @@ Strip curtains function as a thermal barrier between a conditioned space and an 
 
 ### Strip curtains benefits for energy and operations
 
-Strip curtain benefits fall into 3 measurable categories: energy savings, product protection and worker safety. On the energy side, reducing infiltration load directly lowers the duty cycle of the refrigeration compressor, which forms the single largest energy draw in a cold storage operation. Product protection follows from temperature stability: a cooler that holds its set point more consistently keeps perishables within safe temperature bands for longer, reducing spoilage. Worker safety improves because transparent curtains maintain visibility through the opening, so forklift operators and pedestrians can see each other before passing through, unlike a solid insulated door. [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) in adjacent prep areas benefits when strip curtains prevent cold air from bleeding out of the cooler and creating uneven temperature zones in the surrounding space.
+Strip curtain benefits fall into 3 measurable categories: energy savings, product protection and worker safety. On the energy side, reducing infiltration load directly lowers the duty cycle of the refrigeration compressor, which forms the single largest energy draw in a cold storage operation. Product protection follows from temperature stability: a cooler that holds its set point more consistently keeps perishables within safe temperature bands for longer, reducing spoilage. Worker safety improves because transparent curtains maintain visibility through the opening, so forklift operators and pedestrians can see each other before passing through, unlike a solid insulated door. [Central air conditioning installation](central-air-conditioning-installation.md) in adjacent prep areas benefits when strip curtains prevent cold air from bleeding out of the cooler and creating uneven temperature zones in the surrounding space.
 
 ### Strip curtains compared to solid doors and air curtains
 
@@ -34,7 +34,7 @@ Strip curtains show failure in 4 recognizable ways: cracking, stiffening, yellow
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

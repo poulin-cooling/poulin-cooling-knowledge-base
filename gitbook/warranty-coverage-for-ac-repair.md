@@ -20,7 +20,7 @@ Scope identifies precisely which components and failure modes the warranty inclu
 
 Warranty coverage for AC repair ties directly to the quality of the diagnostic work performed beforehand. A technician who completes thorough [system diagnostics](system-diagnostics.md) before replacing a part creates fewer warranty claims because the root cause receives proper identification. Misdiagnosis remains the primary cause of repairs that fail inside the warranty window: the incorrect component is replaced, the original fault continues, and the customer calls back within weeks. Accurate diagnostics lower warranty callbacks and protect both the homeowner and the contractor. Homeowners in locations such as [Largo, FL](https://poulincoolingacandrefrigeration.mintlify.app/serving-largo-fl) or [Safety Harbor, FL](https://poulincoolingacandrefrigeration.mintlify.app/serving-safety-harbor-fl) can arrange these diagnostics with licensed contractors.
 
-Warranty coverage for AC repair connects with installation events. A system that receives a new component during repair receives the manufacturer’s warranty on that part, which begins on the installation date. When repair work reaches a scale close to full system replacement, the warranty framework changes. [AC System Replacement](https://poulincoolingacandrefrigeration.mintlify.app/ac-system-replacement) carries its own multi-year manufacturer and labor warranty framework, separate from a repair warranty. Homeowners comparing repair against replacement need to consider the difference in warranty duration. The same distinction applies to [Central Air Conditioning Installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation), which carries its own multi-year manufacturer and labor warranty framework, separate from a repair warranty.
+Warranty coverage for AC repair connects with installation events. A system that receives a new component during repair receives the manufacturer’s warranty on that part, which begins on the installation date. When repair work reaches a scale close to full system replacement, the warranty framework changes. [AC System Replacement](https://poulincoolingacandrefrigeration.mintlify.app/ac-system-replacement) carries its own multi-year manufacturer and labor warranty framework, separate from a repair warranty. Homeowners comparing repair against replacement need to consider the difference in warranty duration. The same distinction applies to [Central Air Conditioning Installation](central-air-conditioning-installation.md), which carries its own multi-year manufacturer and labor warranty framework, separate from a repair warranty.
 
 A licensed [air conditioning contractor](florida-ac-contractor-license.md) issues the labor portion of the repair warranty and registers the parts warranty with the manufacturer for the homeowner.
 
@@ -42,7 +42,7 @@ Expired warranty status causes the largest share of denied claims that appear va
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

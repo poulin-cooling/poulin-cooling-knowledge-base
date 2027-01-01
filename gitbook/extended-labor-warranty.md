@@ -6,7 +6,7 @@ Extended labor warranty functions as one level of Warranty Coverage Plan. It sit
 
 ### What an extended labor warranty is
 
-An extended labor warranty consists of a written contract in which the installing contractor agrees to return and complete covered repair work without charging the homeowner for labor. The contract states the coverage length in months at the time of purchase and lists the exact repair categories that qualify. A standard manufacturer warranty addresses defective parts alone. Supplemental labor coverage pays for the technician’s time, which usually represents the larger share of any service call. Contractors sometimes present extended labor warranties as an optional addition to [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation). The contract sets the coverage term and eligible repairs before installation takes place.
+An extended labor warranty consists of a written contract in which the installing contractor agrees to return and complete covered repair work without charging the homeowner for labor. The contract states the coverage length in months at the time of purchase and lists the exact repair categories that qualify. A standard manufacturer warranty addresses defective parts alone. Supplemental labor coverage pays for the technician’s time, which usually represents the larger share of any service call. Contractors sometimes present extended labor warranties as an optional addition to [central air conditioning installation](central-air-conditioning-installation.md). The contract sets the coverage term and eligible repairs before installation takes place.
 
 ### Measurable attributes of extended labor warranty protection
 
@@ -48,7 +48,7 @@ Some contractors offer extended labor warranty coverage on new AC installations 
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

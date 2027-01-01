@@ -14,7 +14,7 @@ Four measurable values decide whether a pressure test passes or fails. Test pres
 
 ### How pressure testing relates to the broader refrigerant system
 
-Technicians conduct pressure testing on a refrigerant system to establish the next step in the installation or repair sequence. A successful result allows the system to proceed to evacuation and refrigerant charging. An unsuccessful result directs the technician to find and correct the leak before refrigerant enters the circuit. Specific requirements differ by jurisdiction and must be verified with the EPA. [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) normally requires a licensed contractor such as an FL Certified Air Conditioning Contractor (License #CAC1819909). The same step appears in [new construction AC installation](new-construction-ac-installation.md) where line sets run inside walls and ceilings before finished surfaces close. Omitting the test on a concealed line set creates the later need to cut into finished surfaces when a leak appears.
+Technicians conduct pressure testing on a refrigerant system to establish the next step in the installation or repair sequence. A successful result allows the system to proceed to evacuation and refrigerant charging. An unsuccessful result directs the technician to find and correct the leak before refrigerant enters the circuit. Specific requirements differ by jurisdiction and must be verified with the EPA. [Central air conditioning installation](central-air-conditioning-installation.md) normally requires a licensed contractor such as an FL Certified Air Conditioning Contractor (License #CAC1819909). The same step appears in [new construction AC installation](new-construction-ac-installation.md) where line sets run inside walls and ceilings before finished surfaces close. Omitting the test on a concealed line set creates the later need to cut into finished surfaces when a leak appears.
 
 ### Pressure testing versus vacuum testing and dye testing
 
@@ -36,7 +36,7 @@ Pressure testing covers split systems, packaged units, ductless mini-splits, com
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

@@ -26,7 +26,7 @@ Air Conditioner Maintenance Service produces results that can be measured instea
 
 ### How an AC tune-up relates to the broader cooling system
 
-AC tune-up falls inside the AC Maintenance category and contributes directly to the long-term health of the full cooling system. Regular tune-ups extend equipment lifespan by reducing the mechanical stress that accumulates when coils stay dirty, refrigerant drops low or electrical components remain loose. A system that receives annual service shows lower likelihood of emergency AC repair, because the inspection identifies failing capacitors, refrigerant leaks and worn contactors before they cause a breakdown. The tune-up differs from AC Repair, which corrects a fault that has already stopped or degraded the system, and from Air Conditioning Installation or Air Conditioning Replacement, which remove and set up equipment rather than service what already exists. When a tune-up reveals a fault too significant to correct through adjustment alone, the visit can convert into a repair call rather than leave the problem unresolved. Systems near the end of their service life may reach a point where [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) becomes the more cost-effective path than continued maintenance. [Poulin Cooling A/C and Refrigeration](https://share.google/vW5B5qcQnfHFKnSn8) provides service to Clearwater, FL, Largo, FL, Dunedin, FL and the other communities listed in the service area.
+AC tune-up falls inside the AC Maintenance category and contributes directly to the long-term health of the full cooling system. Regular tune-ups extend equipment lifespan by reducing the mechanical stress that accumulates when coils stay dirty, refrigerant drops low or electrical components remain loose. A system that receives annual service shows lower likelihood of emergency AC repair, because the inspection identifies failing capacitors, refrigerant leaks and worn contactors before they cause a breakdown. The tune-up differs from AC Repair, which corrects a fault that has already stopped or degraded the system, and from Air Conditioning Installation or Air Conditioning Replacement, which remove and set up equipment rather than service what already exists. When a tune-up reveals a fault too significant to correct through adjustment alone, the visit can convert into a repair call rather than leave the problem unresolved. Systems near the end of their service life may reach a point where [central air conditioning installation](central-air-conditioning-installation.md) becomes the more cost-effective path than continued maintenance. [Poulin Cooling A/C and Refrigeration](https://share.google/vW5B5qcQnfHFKnSn8) provides service to Clearwater, FL, Largo, FL, Dunedin, FL and the other communities listed in the service area.
 
 ### Signs a system needs an AC tune-up service
 
@@ -42,7 +42,7 @@ A tune-up typically applies to equipment such as split systems, packaged units, 
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

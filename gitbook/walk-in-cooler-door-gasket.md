@@ -64,7 +64,7 @@ Walk-in cooler door gasket replacement follows a defined sequence. The sequence 
 
 After installation a technician checks the door closure at multiple points around the perimeter, verifies the magnetic strip pulls the door flush against the frame, and confirms no visible light passes through the seal when the door is closed. A dollar-bill test, where a strip of paper is pulled from a closed door, checks compression at any point along the gasket. [New construction AC installation](new-construction-ac-installation.md) projects that include walk-in cold storage specify gasket material and profile at the design stage to match the refrigeration system's operating temperature range.
 
-Work performed under FL Certified Air Conditioning Contractor, License #CAC1819909 includes Commercial Refrigeration Repair in Clearwater, including walk-in cooler door gasket replacement, with after-hours emergency services available. [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) and commercial refrigeration work often run on the same service schedule for food service businesses that operate both systems under one roof.
+Work performed under FL Certified Air Conditioning Contractor, License #CAC1819909 includes Commercial Refrigeration Repair in Clearwater, including walk-in cooler door gasket replacement, with after-hours emergency services available. [Central air conditioning installation](central-air-conditioning-installation.md) and commercial refrigeration work often run on the same service schedule for food service businesses that operate both systems under one roof.
 
 ### Related entities
 
@@ -72,7 +72,7 @@ Work performed under FL Certified Air Conditioning Contractor, License #CAC18199
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

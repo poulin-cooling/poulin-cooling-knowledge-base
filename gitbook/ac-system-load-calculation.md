@@ -26,7 +26,7 @@ Cooling Load Analysis yields one primary output: a heat gain or heat loss value 
 
 - **Infiltration and ventilation:** Air leakage through gaps in the envelope and mechanical ventilation requirements add latent and sensible load that rule-of-thumb sizing methods omit entirely.
 
-The calculation standard that governs how these inputs combine is ACCA Manual J. A completed Manual J Load Calculation supplies a BTU/h figure that maps directly to a specific equipment capacity and removes ambiguity from the equipment selection step. [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) relies on the Manual J figure to match the correct tonnage to the structure before any equipment is ordered.
+The calculation standard that governs how these inputs combine is ACCA Manual J. A completed Manual J Load Calculation supplies a BTU/h figure that maps directly to a specific equipment capacity and removes ambiguity from the equipment selection step. [Central air conditioning installation](central-air-conditioning-installation.md) relies on the Manual J figure to match the correct tonnage to the structure before any equipment is ordered.
 
 ### How AC system load calculation relates to the broader HVAC process
 
@@ -74,7 +74,7 @@ Load calculations such as a Manual J report form part of a proper air conditioni
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

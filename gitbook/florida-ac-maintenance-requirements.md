@@ -22,7 +22,7 @@ Requirements can vary and should be confirmed with the local building authority.
 
 ### Florida AC maintenance requirements relation to installation and new construction standards
 
-Florida AC maintenance requirements define the ongoing service obligations that start once a system passes its installation inspection. [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) must satisfy the Florida Building Code in effect at permit issuance, which includes Manual J load calculations, Manual D duct design, and equipment sizing documentation. After the system receives commissioning and the permit closes, the maintenance requirements become the governing standard for continued compliance. [New construction AC installation](new-construction-ac-installation.md) projects carry identical post-commissioning maintenance obligations as retrofit replacements; building age does not alter the service interval or checklist requirements.
+Florida AC maintenance requirements define the ongoing service obligations that start once a system passes its installation inspection. [Central air conditioning installation](central-air-conditioning-installation.md) must satisfy the Florida Building Code in effect at permit issuance, which includes Manual J load calculations, Manual D duct design, and equipment sizing documentation. After the system receives commissioning and the permit closes, the maintenance requirements become the governing standard for continued compliance. [New construction AC installation](new-construction-ac-installation.md) projects carry identical post-commissioning maintenance obligations as retrofit replacements; building age does not alter the service interval or checklist requirements.
 
 Meeting Florida AC maintenance requirements on a newly installed system supports manufacturer warranty terms. Many equipment warranties stipulate documented annual or semi-annual professional service; missing service records can void coverage on compressors and heat exchangers, the highest-cost components in the system.
 
@@ -44,7 +44,7 @@ Requirements can vary and should be confirmed with the EPA. Property managers an
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

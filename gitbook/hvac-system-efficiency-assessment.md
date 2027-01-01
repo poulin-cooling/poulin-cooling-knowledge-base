@@ -48,7 +48,7 @@ HVAC System Efficiency Assessment occupies the space between preventive maintena
 
 A Routine Filter Change constitutes the most frequent HVAC maintenance activity. It corrects only airflow restriction caused by a dirty filter and yields no measured data. In comparison, an HVAC Efficiency Audit quantifies every primary performance variable and creates a documented baseline. The two services do not replace each other. A clean filter cannot restore efficiency in a system that carries a 15 percent refrigerant undercharge.
 
-Data from efficiency assessments guides equipment replacement choices. When measured performance drops below 70 percent of rated output and repair expenses near the price of a new unit, the assessment supplies the numeric basis for replacement. That replacement requires [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation), which establishes a fresh performance baseline and begins a new measurement cycle. On newly constructed properties the initial efficiency benchmark occurs during [new construction AC installation](new-construction-ac-installation.md) when the system is commissioned against design specifications prior to occupancy.
+Data from efficiency assessments guides equipment replacement choices. When measured performance drops below 70 percent of rated output and repair expenses near the price of a new unit, the assessment supplies the numeric basis for replacement. That replacement requires [central air conditioning installation](central-air-conditioning-installation.md), which establishes a fresh performance baseline and begins a new measurement cycle. On newly constructed properties the initial efficiency benchmark occurs during [new construction AC installation](new-construction-ac-installation.md) when the system is commissioned against design specifications prior to occupancy.
 
 ### Common signs that an HVAC System Efficiency Assessment is needed
 
@@ -88,7 +88,7 @@ An energy-saving HVAC System Efficiency Assessment produces the greatest effect 
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

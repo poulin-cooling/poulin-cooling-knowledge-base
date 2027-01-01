@@ -6,6 +6,7 @@
 ## Core Services
 
 * [Air Conditioning Contractor](air-conditioning-contractor.md)
+* [Central Air Conditioning Installation](central-air-conditioning-installation.md)
 
 ## Systems & Equipment
 
@@ -54,6 +55,7 @@
 * [Contactor Inspection](contactor-inspection.md)
 * [Capacitor Failure](capacitor-failure.md)
 * [AC Not Turning On](ac-not-turning-on.md)
+* [Unusual AC Noises](unusual-ac-noises.md)
 
 ## AC Installation
 
@@ -70,6 +72,7 @@
 * [Florida AC Maintenance Requirements](florida-ac-maintenance-requirements.md)
 * [Air Conditioning Tune-Up](air-conditioning-tune-up.md)
 * [Coil Cleaning](coil-cleaning.md)
+* [Static Pressure Testing](static-pressure-testing.md)
 * [Manufacturer Warranty Requirements](manufacturer-warranty-requirements.md)
 * [HVAC Maintenance Plans](hvac-maintenance-plans.md)
 * [Air Conditioner Lifespan](air-conditioner-lifespan.md)
@@ -100,3 +103,4 @@
 * [Fan Blade Inspection](fan-blade-inspection.md)
 * [HVAC Industry Standards](hvac-industry-standards.md)
 * [Strip Curtains](strip-curtains.md)
+* [ANSI/NSF Standard 7](ansinsf-standard-7.md)

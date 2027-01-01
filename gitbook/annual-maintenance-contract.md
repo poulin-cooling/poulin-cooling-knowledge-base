@@ -12,7 +12,7 @@ The component parts of a Yearly Maintenance Agreement comprise the service sched
 
 ### Measurable attributes: duration, frequency and coverage
 
-An Annual Maintenance Contract remains in force for 12 months from the signing date. A renewal clause activates before the contract expires. Service frequency under a standard AMC equals two to four visits per year. Agreements for commercial systems or high-run-hour equipment sometimes schedule visits every quarter. Coverage changes according to contract tier. A basic Service Contract normally covers labor and inspection only. A premium tier adds parts, refrigerant additions and priority scheduling. Duration stays fixed at one year per term. Multi-year agreements consist of consecutive 12-month periods rather than open-ended arrangements. Contracts that include [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) warranties often require an active AMC to maintain the equipment warranty through the manufacturer's coverage period. [AC maintenance](https://poulincoolingacandrefrigeration.mintlify.app/ac-maintenance) performed under these terms creates documentation of ongoing system condition for warranty purposes.
+An Annual Maintenance Contract remains in force for 12 months from the signing date. A renewal clause activates before the contract expires. Service frequency under a standard AMC equals two to four visits per year. Agreements for commercial systems or high-run-hour equipment sometimes schedule visits every quarter. Coverage changes according to contract tier. A basic Service Contract normally covers labor and inspection only. A premium tier adds parts, refrigerant additions and priority scheduling. Duration stays fixed at one year per term. Multi-year agreements consist of consecutive 12-month periods rather than open-ended arrangements. Contracts that include [central air conditioning installation](central-air-conditioning-installation.md) warranties often require an active AMC to maintain the equipment warranty through the manufacturer's coverage period. [AC maintenance](https://poulincoolingacandrefrigeration.mintlify.app/ac-maintenance) performed under these terms creates documentation of ongoing system condition for warranty purposes.
 
 ### How an annual maintenance contract relates to the broader AC system
 
@@ -40,7 +40,7 @@ An Annual Maintenance Contract addresses the most common causes of AC failure in
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

@@ -26,7 +26,7 @@ Energy Star Certified AC Units carry specific, testable values for every major e
 
 - **EPA-certified compressor:** The compressor in a certified unit must meet rated efficiency under load; an undersized or oversized compressor disqualifies the system from certification regardless of the other components.
 
-Correct sizing of Energy Star Certified AC Units to the building load remains essential. A unit rated at 60,000 BTU/hr installed in a space that requires 30,000 BTU/hr will short-cycle. Short cycling increases energy consumption and speeds compressor wear even on certified equipment. [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) performed with a proper load calculation prevents that mismatch. Poulin Cooling A/C and Refrigeration, a FL Certified Air Conditioning Contractor founded in 2019, performs this work for Clearwater homeowners.
+Correct sizing of Energy Star Certified AC Units to the building load remains essential. A unit rated at 60,000 BTU/hr installed in a space that requires 30,000 BTU/hr will short-cycle. Short cycling increases energy consumption and speeds compressor wear even on certified equipment. [Central air conditioning installation](central-air-conditioning-installation.md) performed with a proper load calculation prevents that mismatch. Poulin Cooling A/C and Refrigeration, a FL Certified Air Conditioning Contractor founded in 2019, performs this work for Clearwater homeowners.
 
 ### Energy Star Certified AC Units rebate eligibility and tax credit qualification
 
@@ -60,7 +60,7 @@ Several conditions show that a non-certified standard-efficiency AC unit has rea
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

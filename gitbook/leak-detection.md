@@ -28,7 +28,7 @@ Time to detect depends on system size and chosen method. A single-zone residenti
 
 Leak Identification becomes necessary under several specific conditions. These conditions include reduced cooling output, ice formation on the evaporator coil, a hissing or bubbling sound near the line set, or a pattern of refrigerant recharges that repeats inside a single cooling season. Ice on the coil results directly from low refrigerant pressure, which lowers the coil surface temperature below the dew point and causes condensate to freeze. A hissing sound near a fitting or valve occurs when the pressure differential across the breach produces turbulent flow. Repeated recharges without a confirmed repair supply strong evidence that a breach was never located and that the added refrigerant escaped through the same opening.
 
-System Integrity describes the state in which the refrigerant circuit holds its charge without loss. Leak detection protects this condition. A system that loses charge gradually runs longer cycles to satisfy the thermostat setpoint, which increases electricity consumption and speeds compressor wear. [Central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) normally includes a pressure test at commissioning to verify system integrity before the refrigerant charge is added and to create a baseline the system should maintain for its entire service life. [Poulin Cooling](https://sl.bing.net/e8QiOAwHvs4) is an FL Certified Air Conditioning Contractor, License #CAC1819909.
+System Integrity describes the state in which the refrigerant circuit holds its charge without loss. Leak detection protects this condition. A system that loses charge gradually runs longer cycles to satisfy the thermostat setpoint, which increases electricity consumption and speeds compressor wear. [Central air conditioning installation](central-air-conditioning-installation.md) normally includes a pressure test at commissioning to verify system integrity before the refrigerant charge is added and to create a baseline the system should maintain for its entire service life. [Poulin Cooling](https://sl.bing.net/e8QiOAwHvs4) is an FL Certified Air Conditioning Contractor, License #CAC1819909.
 
 ### Where leak detection applies across system types
 
@@ -42,7 +42,7 @@ New construction projects require a leak detection pass after the line set is ru
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

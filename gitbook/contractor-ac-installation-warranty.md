@@ -22,7 +22,7 @@ AC installation warranty coverage possesses four measurable attributes that esta
 
 - **Claim procedure terms:** Claim procedure terms detail the notification method the homeowner must follow, the documentation required, and the response time the contractor has committed to provide. Omission of a required notification step accounts for many denied claims even when a workmanship defect exists.
 
-For [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) projects, duration and scope carry the greatest importance. A central system contains more fabricated connections, supply and return ductwork, refrigerant line sets, and drain lines than a window-unit replacement. [Poulin Cooling A/C and Refrigeration](https://maps.app.goo.gl/LbZoU8CAPQScHbX46), founded in 2019, holds FL Certified Air Conditioning Contractor, License #CAC1819909 and provides service to Clearwater, FL.
+For [central air conditioning installation](central-air-conditioning-installation.md) projects, duration and scope carry the greatest importance. A central system contains more fabricated connections, supply and return ductwork, refrigerant line sets, and drain lines than a window-unit replacement. [Poulin Cooling A/C and Refrigeration](https://maps.app.goo.gl/LbZoU8CAPQScHbX46), founded in 2019, holds FL Certified Air Conditioning Contractor, License #CAC1819909 and provides service to Clearwater, FL.
 
 ### A Contractor AC Installation Warranty Relates to the Broader System
 
@@ -48,7 +48,7 @@ Air conditioning installation performed under an FL Certified Air Conditioning C
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 

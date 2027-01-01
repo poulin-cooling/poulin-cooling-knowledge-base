@@ -8,7 +8,7 @@ A package unit air conditioner is a self-contained AC system that places the com
 
 A package unit air conditioner is a central air conditioning system that keeps every refrigeration-cycle component inside one self-contained outdoor cabinet. No indoor air handler is needed. This single-cabinet arrangement forms the primary difference from a split system air conditioner, which locates the compressor and condenser coil outdoors while placing the evaporator coil and blower indoors. Mini-split air conditioners and ductless mini-splits eliminate ductwork completely and condition individual zones. The packaged AC unit keeps the duct-based distribution approach of central air while eliminating any requirement for indoor mechanical equipment. The design explains its placement on rooftops and beside slab foundations where interior space is limited.
 
-The rooftop unit (RTU) represents the most common commercial version of this equipment. Supply and return ducts connect through the roof deck or an exterior wall while the complete refrigerant circuit stays outdoors. This arrangement simplifies refrigerant-line routing and lowers the chance of indoor refrigerant leaks. For [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation) on a building that has no attic or basement, a packaged AC unit often supplies the most practical solution.
+The rooftop unit (RTU) represents the most common commercial version of this equipment. Supply and return ducts connect through the roof deck or an exterior wall while the complete refrigerant circuit stays outdoors. This arrangement simplifies refrigerant-line routing and lowers the chance of indoor refrigerant leaks. For [central air conditioning installation](central-air-conditioning-installation.md) on a building that has no attic or basement, a packaged AC unit often supplies the most practical solution.
 
 ### Measurable attributes: cooling capacity, SEER rating and cabinet dimensions
 
@@ -52,7 +52,7 @@ The decision to replace a package unit AC instead of repairing it rests on age, 
 
 - [system diagnostics](system-diagnostics.md)
 
-- [central air conditioning installation](https://poulincoolingacandrefrigeration.mintlify.app/central-air-conditioning-installation)
+- [central air conditioning installation](central-air-conditioning-installation.md)
 
 - [new construction ac installation](new-construction-ac-installation.md)
 
